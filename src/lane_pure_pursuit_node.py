@@ -17,6 +17,10 @@ lookahead 조향각을 계산한다.
         속도는 무인코더라 개루프 PWM(곡률 기반 스케줄).
 """
 import math
+import os
+import csv
+import time
+import datetime
 import numpy as np
 
 import rclpy
@@ -80,13 +84,52 @@ class LanePurePursuitNode(Node):
         # 미션④ 주차 중 전방캠/차선노드가 죽어도 제어 경로 유지
         self._ovr_timer = self.create_timer(0.05, self._ovr_tick)   # 20Hz
 
+        # ---- 주행 데이터 로그 (CSV, 나중 분석용) ----
+        # 매 제어결정마다 1행 append. 라인버퍼라 Ctrl+C/강제종료돼도 보존됨.
+        log_dir = os.path.expanduser(
+            self.declare_parameter('log_dir', '~/auto_ws/drive_logs').value)
+        os.makedirs(log_dir, exist_ok=True)
+        fn = os.path.join(
+            log_dir, datetime.datetime.now().strftime('drive_%Y%m%d_%H%M%S.csv'))
+        self._logf = open(fn, 'w', buffering=1, newline='')
+        self._logw = csv.writer(self._logf)
+        self._logw.writerow(
+            ['t_iso', 't_mono', 'mode', 'n_pts', 'goal_x_fwd_m', 'goal_y_left_m',
+             'ld_m', 'alpha_deg', 'delta_deg', 'steer_cmd', 'left', 'right', 'lost'])
+        self._logpath = fn
+        self.get_logger().info(f'주행 로그 → {fn}')
+
+    def _logrow(self, mode, steer, left, right, n_pts=0, goal=None,
+                ld=0.0, alpha_deg=0.0, delta_deg=0.0):
+        # 로깅 실패가 절대 제어 루프를 죽이지 않게 (best effort)
+        try:
+            gx = f'{goal[0]:.3f}' if goal is not None else ''
+            gy = f'{goal[1]:.3f}' if goal is not None else ''
+            self._logw.writerow([
+                datetime.datetime.now().isoformat(timespec='milliseconds'),
+                f'{time.monotonic():.3f}', mode, n_pts, gx, gy,
+                f'{ld:.3f}', f'{alpha_deg:.2f}', f'{delta_deg:.2f}',
+                int(steer), int(left), int(right), self._lost])
+        except Exception:
+            pass
+
+    def destroy_node(self):
+        try:
+            self._logf.close()
+        except Exception:
+            pass
+        super().destroy_node()
+
     def _ovr_tick(self):
         if self._stop_active():
             m = MotionCommand()
             m.steering, m.left_speed, m.right_speed = 0, 0, 0
             self.pub.publish(m)
+            self._logrow('STOP', 0, 0, 0)
         elif self._override_active():
             self.pub.publish(self._override_msg)
+            o = self._override_msg
+            self._logrow('OVERRIDE', o.steering, o.left_speed, o.right_speed)
 
     def override_cb(self, msg: MotionCommand):
         self._override_msg = msg
@@ -132,8 +175,10 @@ class LanePurePursuitNode(Node):
         self._lost += 1
         if self._lost >= LOST_STOP_N:
             self._publish(0, 0, 0)
+            self._logrow('LOST_STOP', 0, 0, 0)
         else:
             self._publish(0, SPEED_CURVE, SPEED_CURVE)
+            self._logrow('LOST', 0, SPEED_CURVE, SPEED_CURVE)
 
     def lane_cb(self, msg: LaneInfo):
         # 미션층 개입 중 (발행은 _ovr_tick 타이머가)
@@ -174,6 +219,9 @@ class LanePurePursuitNode(Node):
         speed = int(round(SPEED_STRAIGHT * (1 - t) + SPEED_CURVE * t))
 
         self._publish(steer_cmd, speed, speed)
+        self._logrow('LANE', steer_cmd, speed, speed, n_pts=len(tps),
+                     goal=goal, ld=ld_actual,
+                     alpha_deg=math.degrees(alpha), delta_deg=delta_deg)
 
     def _publish(self, steer, left, right):
         m = MotionCommand()
