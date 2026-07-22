@@ -1,0 +1,155 @@
+[0.321s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'adc_missions', '--symlink-install']
+[0.321s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['adc_missions'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f1a97281240>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f1a97280cd0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f1a97280cd0>>, mixin_verb=('build',))
+[0.893s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.893s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.893s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.893s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.893s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.893s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.893s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/chyun/adc2026/challenge_layout/ros2_ws'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src/adc_missions) by extensions ['ignore', 'ignore_ament_install']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/adc_missions) by extension 'ignore'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/adc_missions) by extension 'ignore_ament_install'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/adc_missions) by extensions ['colcon_pkg']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/adc_missions) by extension 'colcon_pkg'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/adc_missions) by extensions ['colcon_meta']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/adc_missions) by extension 'colcon_meta'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/adc_missions) by extensions ['ros']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/adc_missions) by extension 'ros'
+[0.930s] DEBUG:colcon.colcon_core.package_identification:Package 'src/adc_missions' with type 'ros.ament_python' and name 'adc_missions'
+[0.930s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_perception_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.930s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_perception_pkg) by extension 'ignore'
+[0.930s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_perception_pkg) by extension 'ignore_ament_install'
+[0.931s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_perception_pkg) by extensions ['colcon_pkg']
+[0.931s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_perception_pkg) by extension 'colcon_pkg'
+[0.931s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_perception_pkg) by extensions ['colcon_meta']
+[0.931s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_perception_pkg) by extension 'colcon_meta'
+[0.931s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_perception_pkg) by extensions ['ros']
+[0.931s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_perception_pkg) by extension 'ros'
+[0.933s] DEBUG:colcon.colcon_core.package_identification:Package 'src/camera_perception_pkg' with type 'ros.ament_python' and name 'camera_perception_pkg'
+[0.933s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.933s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces_pkg) by extension 'ignore'
+[0.933s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces_pkg) by extension 'ignore_ament_install'
+[0.933s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces_pkg) by extensions ['colcon_pkg']
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces_pkg) by extension 'colcon_pkg'
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces_pkg) by extensions ['colcon_meta']
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces_pkg) by extension 'colcon_meta'
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces_pkg) by extensions ['ros']
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces_pkg) by extension 'ros'
+[0.936s] DEBUG:colcon.colcon_core.package_identification:Package 'src/interfaces_pkg' with type 'ros.ament_cmake' and name 'interfaces_pkg'
+[0.936s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.936s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.936s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.936s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.936s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.005s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'camera_perception_pkg' in 'src/camera_perception_pkg'
+[1.005s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'interfaces_pkg' in 'src/interfaces_pkg'
+[1.006s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.006s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.010s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/chyun/adc2026/challenge_layout/ros2_ws/install
+[1.014s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 370 installed packages in /opt/ros/humble
+[1.018s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.142s] Level 5:colcon.colcon_core.verb:set package 'adc_missions' build argument 'cmake_args' from command line to 'None'
+[1.142s] Level 5:colcon.colcon_core.verb:set package 'adc_missions' build argument 'cmake_target' from command line to 'None'
+[1.142s] Level 5:colcon.colcon_core.verb:set package 'adc_missions' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.142s] Level 5:colcon.colcon_core.verb:set package 'adc_missions' build argument 'cmake_clean_cache' from command line to 'False'
+[1.142s] Level 5:colcon.colcon_core.verb:set package 'adc_missions' build argument 'cmake_clean_first' from command line to 'False'
+[1.142s] Level 5:colcon.colcon_core.verb:set package 'adc_missions' build argument 'cmake_force_configure' from command line to 'False'
+[1.142s] Level 5:colcon.colcon_core.verb:set package 'adc_missions' build argument 'ament_cmake_args' from command line to 'None'
+[1.142s] Level 5:colcon.colcon_core.verb:set package 'adc_missions' build argument 'catkin_cmake_args' from command line to 'None'
+[1.142s] Level 5:colcon.colcon_core.verb:set package 'adc_missions' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.143s] DEBUG:colcon.colcon_core.verb:Building package 'adc_missions' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions', 'merge_install': False, 'path': '/home/chyun/adc2026/challenge_layout/ros2_ws/src/adc_missions', 'symlink_install': True, 'test_result_base': None}
+[1.143s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.145s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.145s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/chyun/adc2026/challenge_layout/ros2_ws/src/adc_missions' with build type 'ament_python'
+[1.145s] Level 1:colcon.colcon_core.shell:create_environment_hook('adc_missions', 'ament_prefix_path')
+[1.158s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.158s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/hook/ament_prefix_path.ps1'
+[1.160s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/hook/ament_prefix_path.dsv'
+[1.161s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/hook/ament_prefix_path.sh'
+[1.162s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.163s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.868s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/chyun/adc2026/challenge_layout/ros2_ws/src/adc_missions'
+[1.869s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.869s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.890s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: extract_messages, build_scripts, init_catalog, update_catalog, setopt, sdist, build_clib, install, upload, bdist, test, check, install_headers, build, install_scripts, egg_info, rotate, upload_docs, easy_install, bdist_egg, bdist_wheel, register, install_egg_info, clean, compile_catalog, dist_info, build_py, install_lib, saveopts, install_data, bdist_dumb, alias, bdist_rpm, develop, symlink_data, build_ext
+[3.543s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --multi-version, --quiet, --find-links, --always-copy, --build-directory, --verbose, --install-layout, --site-dirs, --always-unzip, --editable, --exclude-scripts, --help, --version, --user, --prefix, --upgrade, --script-dir, --no-find-links, --local-snapshots-ok, --no-deps, --install-dir, --uninstall, --force-installation-into-system-dir, --index-url, --record, --allow-hosts, --optimize, --dry-run, --no-user-cfg, --zip-ok, --egg-path
+[3.552s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions': AMENT_PREFIX_PATH=/home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions:/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg:/opt/ros/humble PYTHONPATH=/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/build/camera_perception_pkg:/home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/build --no-deps symlink_data
+[4.680s] Level 1:colcon.colcon_core.shell:create_environment_hook('adc_missions', 'pythonpath_develop')
+[4.680s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/share/adc_missions/hook/pythonpath_develop.ps1'
+[4.681s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/share/adc_missions/hook/pythonpath_develop.dsv'
+[4.682s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/share/adc_missions/hook/pythonpath_develop.sh'
+[4.683s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions' returned '0': AMENT_PREFIX_PATH=/home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions:/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg:/opt/ros/humble PYTHONPATH=/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/build/camera_perception_pkg:/home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/build --no-deps symlink_data
+[4.689s] Level 1:colcon.colcon_core.environment:checking '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions' for CMake module files
+[4.690s] Level 1:colcon.colcon_core.environment:checking '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions' for CMake config files
+[4.691s] Level 1:colcon.colcon_core.environment:checking '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib'
+[4.691s] Level 1:colcon.colcon_core.environment:checking '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/bin'
+[4.691s] Level 1:colcon.colcon_core.environment:checking '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/pkgconfig/adc_missions.pc'
+[4.692s] Level 1:colcon.colcon_core.environment:checking '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages'
+[4.692s] Level 1:colcon.colcon_core.shell:create_environment_hook('adc_missions', 'pythonpath')
+[4.692s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/hook/pythonpath.ps1'
+[4.693s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/hook/pythonpath.dsv'
+[4.694s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/hook/pythonpath.sh'
+[4.695s] Level 1:colcon.colcon_core.environment:checking '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/bin'
+[4.695s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(adc_missions)
+[4.696s] INFO:colcon.colcon_core.shell:Creating package script '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/package.ps1'
+[4.699s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/package.dsv'
+[4.701s] INFO:colcon.colcon_core.shell:Creating package script '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/package.sh'
+[4.703s] INFO:colcon.colcon_core.shell:Creating package script '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/package.bash'
+[4.705s] INFO:colcon.colcon_core.shell:Creating package script '/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/package.zsh'
+[4.706s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/colcon-core/packages/adc_missions)
+[4.707s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.707s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.707s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.707s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.718s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.718s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.718s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.747s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.748s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/chyun/adc2026/challenge_layout/ros2_ws/install/local_setup.ps1'
+[4.752s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/chyun/adc2026/challenge_layout/ros2_ws/install/_local_setup_util_ps1.py'
+[4.756s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/chyun/adc2026/challenge_layout/ros2_ws/install/setup.ps1'
+[4.759s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/chyun/adc2026/challenge_layout/ros2_ws/install/local_setup.sh'
+[4.760s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/chyun/adc2026/challenge_layout/ros2_ws/install/_local_setup_util_sh.py'
+[4.762s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/chyun/adc2026/challenge_layout/ros2_ws/install/setup.sh'
+[4.764s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/chyun/adc2026/challenge_layout/ros2_ws/install/local_setup.bash'
+[4.765s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/chyun/adc2026/challenge_layout/ros2_ws/install/setup.bash'
+[4.768s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/chyun/adc2026/challenge_layout/ros2_ws/install/local_setup.zsh'
+[4.769s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/chyun/adc2026/challenge_layout/ros2_ws/install/setup.zsh'

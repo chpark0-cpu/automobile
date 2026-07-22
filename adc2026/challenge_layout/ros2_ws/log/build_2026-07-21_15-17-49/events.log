@@ -1,0 +1,63 @@
+[0.000000] (-) TimerEvent: {}
+[0.000175] (-) JobUnselected: {'identifier': 'camera_perception_pkg'}
+[0.000232] (-) JobUnselected: {'identifier': 'interfaces_pkg'}
+[0.000280] (adc_missions) JobQueued: {'identifier': 'adc_missions', 'dependencies': OrderedDict([('camera_perception_pkg', '/home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg'), ('interfaces_pkg', '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg')])}
+[0.001222] (adc_missions) JobStarted: {'identifier': 'adc_missions'}
+[0.099566] (-) TimerEvent: {}
+[0.199774] (-) TimerEvent: {}
+[0.299977] (-) TimerEvent: {}
+[0.400179] (-) TimerEvent: {}
+[0.500382] (-) TimerEvent: {}
+[0.602387] (-) TimerEvent: {}
+[0.702593] (-) TimerEvent: {}
+[0.802792] (-) TimerEvent: {}
+[0.903001] (-) TimerEvent: {}
+[1.003488] (-) TimerEvent: {}
+[1.103691] (-) TimerEvent: {}
+[1.206382] (-) TimerEvent: {}
+[1.306579] (-) TimerEvent: {}
+[1.407398] (-) TimerEvent: {}
+[1.507614] (-) TimerEvent: {}
+[1.607840] (-) TimerEvent: {}
+[1.709465] (-) TimerEvent: {}
+[1.809685] (-) TimerEvent: {}
+[1.909897] (-) TimerEvent: {}
+[2.010120] (-) TimerEvent: {}
+[2.110344] (-) TimerEvent: {}
+[2.211411] (-) TimerEvent: {}
+[2.267000] (adc_missions) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/build', '--no-deps', 'symlink_data'], 'cwd': '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'AI_AGENT': 'claude-code_2-1-215_agent', 'USER': 'chyun', 'CLAUDE_CODE_ENTRYPOINT': 'cli', 'LC_TIME': 'ko_KR.UTF-8', 'GIT_EDITOR': 'true', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/chyun', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/chyun/adc2026/challenge_layout/ros2_ws', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'CLAUDE_CODE_CHILD_SESSION': '1', 'LC_MONETARY': 'ko_KR.UTF-8', 'SYSTEMD_EXEC_PID': '1213', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/chyun/miniconda3', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/chyun/adc2026/challenge_layout/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'chyun', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'chyun', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/chyun/miniconda3/condabin:/opt/ros/humble/bin:/home/chyun/.local/bin:/home/chyun/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/chyun-950XBE:@/tmp/.ICE-unix/1181,unix/chyun-950XBE:/tmp/.ICE-unix/1181', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ko_KR.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/dc744a23_bfb0_4de3_b721_682459422285', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'CLAUDE_EFFORT': 'xhigh', 'DISPLAY': ':0', 'CLAUDE_PID': '102545', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ko_KR.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.7IKNS3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.516', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '1', 'AMENT_PREFIX_PATH': '/home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions:/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg:/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/chyun/miniconda3/bin/python', 'SHELL': '/bin/bash', 'LC_NAME': 'ko_KR.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'CLAUDE_CODE_SESSION_ID': 'd6f67146-1816-4dff-b0ef-821b0d4a363e', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CLAUDECODE': '1', 'LC_MEASUREMENT': 'ko_KR.UTF-8', '_CONDA_EXE': '/home/chyun/miniconda3/bin/conda', 'LC_IDENTIFICATION': 'ko_KR.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/chyun/miniconda3/bin/conda', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CLAUDE_CODE_EXECPATH': '/home/chyun/.local/share/claude/versions/2.1.215', 'PYTHONPATH': '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/build/camera_perception_pkg:/home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ko_KR.UTF-8', 'LC_PAPER': 'ko_KR.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg'}, 'shell': False}
+[2.315374] (-) TimerEvent: {}
+[2.415566] (-) TimerEvent: {}
+[2.515761] (-) TimerEvent: {}
+[2.615963] (-) TimerEvent: {}
+[2.716170] (-) TimerEvent: {}
+[2.816380] (-) TimerEvent: {}
+[2.874978] (adc_missions) StdoutLine: {'line': b'running develop\n'}
+[2.916483] (-) TimerEvent: {}
+[3.016691] (-) TimerEvent: {}
+[3.116904] (-) TimerEvent: {}
+[3.217103] (-) TimerEvent: {}
+[3.302782] (adc_missions) StdoutLine: {'line': b'running egg_info\n'}
+[3.303595] (adc_missions) StdoutLine: {'line': b'writing adc_missions.egg-info/PKG-INFO\n'}
+[3.307614] (adc_missions) StdoutLine: {'line': b'writing dependency_links to adc_missions.egg-info/dependency_links.txt\n'}
+[3.307857] (adc_missions) StdoutLine: {'line': b'writing entry points to adc_missions.egg-info/entry_points.txt\n'}
+[3.307999] (adc_missions) StdoutLine: {'line': b'writing requirements to adc_missions.egg-info/requires.txt\n'}
+[3.308114] (adc_missions) StdoutLine: {'line': b'writing top-level names to adc_missions.egg-info/top_level.txt\n'}
+[3.309989] (adc_missions) StdoutLine: {'line': b"reading manifest file 'adc_missions.egg-info/SOURCES.txt'\n"}
+[3.313628] (adc_missions) StdoutLine: {'line': b"writing manifest file 'adc_missions.egg-info/SOURCES.txt'\n"}
+[3.317148] (adc_missions) StdoutLine: {'line': b'running build_ext\n'}
+[3.317362] (-) TimerEvent: {}
+[3.318015] (adc_missions) StdoutLine: {'line': b'Creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages/adc-missions.egg-link (link to .)\n'}
+[3.319933] (adc_missions) StdoutLine: {'line': b'Installing lane_detector script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions\n'}
+[3.320519] (adc_missions) StdoutLine: {'line': b'Installing obstacle_avoidance script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions\n'}
+[3.323522] (adc_missions) StdoutLine: {'line': b'Installing parking script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions\n'}
+[3.323689] (adc_missions) StdoutLine: {'line': b'Installing parking_line script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions\n'}
+[3.323814] (adc_missions) StdoutLine: {'line': b'Installing pure_pursuit script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions\n'}
+[3.323930] (adc_missions) StdoutLine: {'line': b'Installing serial_bridge script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions\n'}
+[3.324043] (adc_missions) StdoutLine: {'line': b'Installing traffic_stop_go script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions\n'}
+[3.324154] (adc_missions) StdoutLine: {'line': b'\n'}
+[3.324264] (adc_missions) StdoutLine: {'line': b'Installed /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions\n'}
+[3.324390] (adc_missions) StdoutLine: {'line': b'running symlink_data\n'}
+[3.367414] (adc_missions) CommandEnded: {'returncode': 0}
+[3.396378] (adc_missions) JobEnded: {'identifier': 'adc_missions', 'rc': 0}
+[3.396844] (-) EventReactorShutdown: {}

@@ -1,0 +1,23 @@
+[2.406s] Invoking command in '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions': AMENT_PREFIX_PATH=/home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions:/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg:/opt/ros/humble PYTHONPATH=/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/build/camera_perception_pkg:/home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/build --no-deps symlink_data
+[3.015s] running develop
+[3.459s] running egg_info
+[3.460s] writing adc_missions.egg-info/PKG-INFO
+[3.460s] writing dependency_links to adc_missions.egg-info/dependency_links.txt
+[3.461s] writing entry points to adc_missions.egg-info/entry_points.txt
+[3.461s] writing requirements to adc_missions.egg-info/requires.txt
+[3.462s] writing top-level names to adc_missions.egg-info/top_level.txt
+[3.466s] reading manifest file 'adc_missions.egg-info/SOURCES.txt'
+[3.473s] writing manifest file 'adc_missions.egg-info/SOURCES.txt'
+[3.475s] running build_ext
+[3.478s] Creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages/adc-missions.egg-link (link to .)
+[3.478s] Installing lane_detector script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions
+[3.479s] Installing obstacle_avoidance script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions
+[3.479s] Installing parking script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions
+[3.481s] Installing parking_line script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions
+[3.481s] Installing pure_pursuit script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions
+[3.481s] Installing serial_bridge script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions
+[3.482s] Installing traffic_stop_go script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions
+[3.482s] 
+[3.482s] Installed /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions
+[3.482s] running symlink_data
+[3.537s] Invoked command in '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions' returned '0': AMENT_PREFIX_PATH=/home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions:/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg:/opt/ros/humble PYTHONPATH=/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/build/camera_perception_pkg:/home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/build --no-deps symlink_data

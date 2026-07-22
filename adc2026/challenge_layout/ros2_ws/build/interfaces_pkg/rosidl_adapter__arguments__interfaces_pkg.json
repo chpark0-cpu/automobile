@@ -1,0 +1,21 @@
+{
+  "package_name": "interfaces_pkg",
+  "non_idl_tuples": [
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/Point2D.msg",
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/Vector2.msg",
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/Pose2D.msg",
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/BoundingBox2D.msg",
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/BoundingBox3D.msg",
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/Mask.msg",
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/KeyPoint2D.msg",
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/KeyPoint2DArray.msg",
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/KeyPoint3D.msg",
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/KeyPoint3DArray.msg",
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/Detection.msg",
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/DetectionArray.msg",
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/LaneInfo.msg",
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/MotionCommand.msg",
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/TargetPoint.msg",
+    "/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg:msg/PathPlanningResult.msg"
+  ]
+}

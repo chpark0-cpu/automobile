@@ -1,0 +1,9 @@
+source;share/adc_missions/hook/pythonpath.ps1
+source;share/adc_missions/hook/pythonpath.dsv
+source;share/adc_missions/hook/pythonpath.sh
+source;share/adc_missions/hook/ament_prefix_path.ps1
+source;share/adc_missions/hook/ament_prefix_path.dsv
+source;share/adc_missions/hook/ament_prefix_path.sh
+source;../../build/adc_missions/share/adc_missions/hook/pythonpath_develop.ps1
+source;../../build/adc_missions/share/adc_missions/hook/pythonpath_develop.dsv
+source;../../build/adc_missions/share/adc_missions/hook/pythonpath_develop.sh

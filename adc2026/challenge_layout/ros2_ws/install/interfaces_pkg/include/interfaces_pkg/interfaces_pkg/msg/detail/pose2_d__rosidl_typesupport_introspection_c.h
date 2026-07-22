@@ -1,0 +1,1 @@
+/home/chyun/adc2026/challenge_layout/ros2_ws/build/interfaces_pkg/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/pose2_d__rosidl_typesupport_introspection_c.h

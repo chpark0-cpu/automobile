@@ -1,0 +1,366 @@
+#!/usr/bin/env python3
+"""
+미션 ① 차선검출 노드 — BEV + 슬라이딩윈도우 (LIMO limo_lane_detection 알고리즘의 rclpy 이식)
+
+구조:
+  LaneDetectorCV : ROS 의존성 없는 순수 OpenCV 파이프라인 (오프라인 테스트 가능)
+  LaneDetectorNode : rclpy 래퍼 (usb_cam 이미지 구독 → LaneInfo 발행)
+
+파이프라인:
+  BGR → HSV 흰색 마스크(트랙=검정, 차선=흰색, 고대비) → BEV 원근변환
+  → 하단 히스토그램으로 좌/우 차선 베이스 → 슬라이딩윈도우 추적
+  → 윈도우별 차선중앙점(mid) 산출 → target_points (BEV 픽셀좌표)
+
+출력 좌표계(BEV 픽셀): lane_pure_pursuit_node와 약속 —
+  CAR_CENTER_PX = (BEV_W/2, BEV_H-1),  PX_PER_M = BEV 캘리브레이션으로 결정.
+
+노이즈 거부 방어장치 (흰색 이물질을 차선으로 오인식하는 문제 대응 — autovehi의
+거부 게이트를 이 BEV 파이프라인에 이식): (A) base 탐색 x-밴드, (B) 프레임간 점프
+클램프, (C) 좌우 차선폭 일관성. 상단 "방어장치" 상수 블록에서 튜닝/비활성 가능.
+(얇기 게이트 (D)는 이 BEV의 원거리 렌더 특성과 충돌해 제외 — 해당 블록 주석 참고.)
+
+오프라인 테스트 (ROS 불필요, 이 파일 단독):
+  python3 lane_detector_node.py --selftest              # 방어장치 로직 검증
+  python3 lane_detector_node.py --test <이미지> [--out out.jpg]   # 정상 프레임 무회귀
+
+실차 실행 (Ubuntu 22.04 + ROS2 Humble):
+  ros2 run usb_cam usb_cam_node_exe --ros-args -r __ns:=/cam_front ...
+  python3 lane_detector_node.py            # /cam_front/image_raw 구독
+"""
+import sys
+import numpy as np
+import cv2
+
+# ---------------- 튜닝 파라미터 (📏 실차 캘리브 대상) ----------------
+# 흰색 마스크 (HSV): 무채색(S) + 밝기(V)는 BEV 내 Otsu 적응 임계 (검정로드 vs 흰선 이분)
+#   고정 임계는 실내조명에서 실패 확인(steering_1.jpg: 차선 V≈160) → 적응형 채택
+V_MIN_FLOOR = 110        # Otsu 결과가 이보다 낮아지지 않게 (전부 어두울 때 오검출 방지)
+WHITE_S_MAX = 70
+
+# BEV 출력 크기 (작게 → 연산 절약; C920 640x480 입력 기준)
+BEV_W, BEV_H = 320, 240
+
+# BEV 원근변환 소스 사다리꼴 (입력 이미지 크기에 대한 비율; 카메라 장착 후 필수 캘리브)
+#   순서: 좌하, 좌상, 우상, 우하 (x비율, y비율)
+# 📏 2026-07-18 실차 캘리브 (run_20260718_164609 직선 프레임에서 차선 2선 RANSAC 피팅
+#   → 차선폭 850mm=150px·수직 강제 호모그래피 역산. 직선/커브 프레임 검증 완료):
+#   - 차선이 BEV에서 수직 평행, 주차박스는 직사각형으로 복원됨 (이전: ~30° 전단 → 상시 우향 편향)
+#   - 하단 모서리가 이미지 밖(x<0, x>1)인 건 정상 — BEV가 이미지보다 넓은 지면을 커버
+#   ⚠️ 카메라 마운트(높이/피치/요)를 움직이면 재캘리브 필수
+#   ⚠️ 세로 스케일(전방거리)은 점선 실측 대기 — 점선 1마디+빈틈 길이를 줄자로 재면 확정 가능
+SRC_FRAC = [(-0.1582, 0.9792), (0.0908, 0.6188), (0.8977, 0.6188), (1.1582, 0.9792)]
+
+# 슬라이딩윈도우
+N_WINDOWS = 9
+WIN_MARGIN = 35          # 윈도우 반폭 [px]
+MIN_PIX = 25             # 윈도우 내 최소 픽셀 수
+# 리뷰(2차)#7: 히스토그램 베이스 임계 — 이전 300은 255스케일 합(≈흰 1.2px)이라
+# 사실상 무필터였음. '흰 픽셀 수'로 의미를 고정 (하단 1/3 = 80행 중 최소 개수)
+HIST_PEAK_MIN_PX = 10
+
+# 차선 폭 (BEV 픽셀; 850mm ↔ 캘리브로 환산. 한쪽 차선만 보일 때 오프셋용)
+LANE_WIDTH_PX = 150
+
+# ================= 방어장치 (흰색 이물질 오인식 거부) =================
+# autovehi(jsahn-cpu)의 거부 게이트를 BEV+슬라이딩윈도우 파이프라인에 이식한 것.
+# 원리는 "흰 픽셀 밀도만 따라가던" 기존 검출을 위치·모양·시간 관문으로 걸러
+# 차선 외부 흰 그림/차선 중간 주차선/흰 책상다리 번짐 등을 base로 물지 않게 한다.
+# 각 값을 크게(밴드는 (0,1), 나머지는 아주 큰 수) 주면 해당 게이트를 사실상 끌 수 있다.
+
+# (A) base 탐색 x-밴드 — 히스토그램 argmax를 이 비율 범위 안에서만 찾는다.
+#     좌/우 경계는 기존과 동일하게 0.5(중앙)로 두고 바깥 5%만 잘라낸다 → 정상 차선
+#     검출은 그대로 유지(steering1에서 baseline과 타겟점 완전 일치 확인)하면서,
+#     BEV 가장자리(차로 밖)로 투영되는 흰 물체가 base가 되는 것만 배제한다.
+BASE_L_X_RANGE = (0.05, 0.50)
+BASE_R_X_RANGE = (0.50, 0.95)
+
+# (B) 프레임간 점프 클램프 — base가 직전 프레임 대비 이보다 많이 튀면 노이즈로 보고
+#     이전 base를 유지한다. 흰 이물질이 한 프레임 반짝 나타나 base를 뺏는 걸 막는다.
+BASE_MAX_JUMP_PX = 40
+#     단, 이 횟수만큼 연속으로 점프가 관측되면 "진짜 차선이 이동"으로 보고 새 base 수용
+#     — 급커브/차선변경(개루프 S-턴 후 재락온)에서 영구 고착되지 않게 하는 안전장치.
+BASE_LOST_RESET = 8
+
+# (C) 좌우 차선폭 일관성 — 좌/우가 동시에 잡혔는데 그 간격이 LANE_WIDTH_PX에서
+#     이보다 벗어나면 한쪽이 노이즈(예: 주차선)로 보고, 이전 base에 더 가까운 쪽만
+#     신뢰해 반대쪽은 오프셋으로 유도한다. BEV에선 차선폭이 거의 일정하다는 성질 이용.
+LANE_WIDTH_TOL_PX = 60
+
+# (D) 얇기(thinness) 게이트는 도입 검토 후 제외했다 — 이 BEV는 원거리에서 정상 차선도
+#     원근 스트레치로 행별 x폭이 20~24px까지 넓게 렌더돼(steering1 실측), 얇은 선만
+#     통과시키면 정상 lookahead 점들이 잘려 나갔다. 가로줄(정지선)/블롭 거부는 lane
+#     검출이 아니라 mission3 traffic의 STOP_LINE 단계에서 다루는 게 맞다.
+
+
+class LaneDetectorCV:
+    """ROS 없이 동작하는 차선검출 코어. detect(bgr) → (target_points, debug_bgr)"""
+
+    def __init__(self, bev_w=BEV_W, bev_h=BEV_H, src_frac=None):
+        self.bev_w, self.bev_h = bev_w, bev_h
+        self.src_frac = src_frac or SRC_FRAC
+        self._M = None
+        self._in_shape = None
+        # 방어장치(B) 프레임간 클램프용 추적 상태 — detect()가 프레임마다 갱신한다.
+        # (원래 이 클래스는 무상태였다; 시간 관문을 넣으며 autovehi의 prev_right_x/
+        #  lost_count와 같은 최소 상태를 도입.) 단일 이미지 --test에선 prev=None이라
+        # 클램프가 자동으로 비활성 = 기존 동작과 동일.
+        self.prev_lx = None
+        self.prev_rx = None
+        self._lost_l = 0
+        self._lost_r = 0
+
+    def _resolve_base(self, hist, x_range, prev, lost_attr):
+        """히스토그램에서 base 컬럼을 고르되 방어장치 (A)x-밴드 + (B)점프 클램프를
+        적용한다. 반환 (base_x, ok). ok=False면 이번 프레임 이 쪽 차선은 미검출."""
+        lo = max(0, int(x_range[0] * self.bev_w))
+        hi = min(self.bev_w, int(x_range[1] * self.bev_w))
+        if hi <= lo:
+            return (prev if prev is not None else lo), False
+        # (A) 밴드 안에서만 argmax — 차로 밖 흰 물체는 애초에 후보에서 제외
+        x = int(np.argmax(hist[lo:hi])) + lo
+        if hist[x] < HIST_PEAK_MIN_PX:
+            return (prev if prev is not None else x), False
+        # (B) 직전 base 대비 급점프면 노이즈로 간주하고 이전 base 유지
+        if prev is not None and abs(x - prev) > BASE_MAX_JUMP_PX:
+            lost = getattr(self, lost_attr) + 1
+            setattr(self, lost_attr, lost)
+            if lost < BASE_LOST_RESET:
+                return prev, True
+            # 연속 거부 누적 → 실제 차선 이동으로 수용(아래로 진행해 새 x 채택)
+        setattr(self, lost_attr, 0)
+        return x, True
+
+    def _fuse_lr(self, l_here, r_here):
+        """윈도우의 좌/우 검출을 타겟 x 하나로 합친다. 방어장치 (C) 차선폭 일관성
+        포함 — 둘 다 잡혔는데 폭이 LANE_WIDTH_PX에서 크게 벗어나면 한쪽이 노이즈로
+        보고 이전 base에 더 가까운(연속적인) 쪽만 신뢰한다. 둘 다 없으면 None."""
+        if l_here is not None and r_here is not None:
+            width = r_here - l_here
+            if width <= 0 or abs(width - LANE_WIDTH_PX) > LANE_WIDTH_TOL_PX:
+                l_off = abs(l_here - self.prev_lx) if self.prev_lx is not None else 0
+                r_off = abs(r_here - self.prev_rx) if self.prev_rx is not None else 0
+                if r_off <= l_off:
+                    return r_here - LANE_WIDTH_PX // 2
+                return l_here + LANE_WIDTH_PX // 2
+            return (l_here + r_here) // 2
+        if l_here is not None:
+            return l_here + LANE_WIDTH_PX // 2
+        if r_here is not None:
+            return r_here - LANE_WIDTH_PX // 2
+        return None
+
+    def _perspective(self, shape):
+        if self._M is not None and self._in_shape == shape[:2]:
+            return self._M
+        h, w = shape[:2]
+        src = np.float32([[fx * w, fy * h] for fx, fy in self.src_frac])
+        dst = np.float32([[0, self.bev_h], [0, 0],
+                          [self.bev_w, 0], [self.bev_w, self.bev_h]])
+        self._M = cv2.getPerspectiveTransform(src, dst)
+        self._in_shape = shape[:2]
+        return self._M
+
+    def detect(self, bgr):
+        """returns (target_points [(x,y) BEV px, 아래→위 순], debug BEV BGR)"""
+        hsv = cv2.cvtColor(bgr, cv2.COLOR_BGR2HSV)
+        M = self._perspective(bgr.shape)
+        # BEV로 먼저 워핑 후 그 안에서 적응 임계 → 조명 변화에 강건
+        v_bev = cv2.warpPerspective(hsv[:, :, 2], M, (self.bev_w, self.bev_h))
+        s_bev = cv2.warpPerspective(hsv[:, :, 1], M, (self.bev_w, self.bev_h))
+        otsu_thr, _ = cv2.threshold(v_bev, 0, 255,
+                                    cv2.THRESH_BINARY + cv2.THRESH_OTSU)
+        thr = max(float(otsu_thr), float(V_MIN_FLOOR))
+        bev = ((v_bev >= thr) & (s_bev <= WHITE_S_MAX)).astype(np.uint8) * 255
+        bev = cv2.morphologyEx(bev, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+
+        debug = cv2.cvtColor(bev, cv2.COLOR_GRAY2BGR)
+
+        # 하단 1/3 히스토그램으로 좌/우 베이스 (흰 픽셀 '개수' 단위 — 리뷰(2차)#7)
+        # 방어장치 (A)x-밴드 + (B)프레임간 점프 클램프를 _resolve_base가 적용한다.
+        hist = (bev[self.bev_h * 2 // 3:, :] > 0).sum(axis=0)
+        lx, l_ok = self._resolve_base(hist, BASE_L_X_RANGE, self.prev_lx, "_lost_l")
+        rx, r_ok = self._resolve_base(hist, BASE_R_X_RANGE, self.prev_rx, "_lost_r")
+        # 수용된 base만 다음 프레임 클램프 기준으로 갱신(미검출 시 마지막 base 유지 →
+        # 잠깐의 소실이 추적을 지우지 않게). base는 loop가 곡률 추적하며 변형하므로
+        # 여기서 먼저 캡처한다.
+        if l_ok:
+            self.prev_lx = lx
+        if r_ok:
+            self.prev_rx = rx
+
+        win_h = self.bev_h // N_WINDOWS
+        nz_y, nz_x = bev.nonzero()
+        targets = []
+
+        for i in range(N_WINDOWS):
+            y_hi = self.bev_h - i * win_h
+            y_lo = y_hi - win_h
+            y_c = (y_hi + y_lo) // 2
+            l_here = r_here = None
+
+            for side, ok, base in (('L', l_ok, lx), ('R', r_ok, rx)):
+                if not ok:
+                    continue
+                x0, x1 = base - WIN_MARGIN, base + WIN_MARGIN
+                sel = (nz_y >= y_lo) & (nz_y < y_hi) & (nz_x >= x0) & (nz_x < x1)
+                n = int(sel.sum())
+                color = (0, 255, 0) if side == 'L' else (0, 200, 255)
+                cv2.rectangle(debug, (x0, y_lo), (x1, y_hi), color, 1)
+                if n >= MIN_PIX:
+                    cx = int(nz_x[sel].mean())
+                    if side == 'L':
+                        lx, l_here = cx, cx
+                    else:
+                        rx, r_here = cx, cx
+                # 점선(중앙선)은 빈 구간이 있으므로 미검출 시 베이스 유지(관성)
+
+            tx = self._fuse_lr(l_here, r_here)   # 방어장치 (C) 차선폭 일관성 포함
+            if tx is None:
+                continue
+            tx = int(np.clip(tx, 0, self.bev_w - 1))
+            targets.append((tx, y_c))
+            cv2.circle(debug, (tx, y_c), 4, (255, 0, 255), -1)
+
+        cv2.line(debug, (self.bev_w // 2, self.bev_h - 1),
+                 (self.bev_w // 2, self.bev_h - 15), (255, 255, 0), 1)
+        return targets, debug
+
+
+# ============================ ROS2 래퍼 ============================
+def ros_main():
+    import rclpy
+    from rclpy.node import Node
+    from rclpy.qos import QoSProfile, QoSReliabilityPolicy, QoSHistoryPolicy
+    from sensor_msgs.msg import Image
+    from cv_bridge import CvBridge
+    from interfaces_pkg.msg import LaneInfo, TargetPoint
+
+    class LaneDetectorNode(Node):
+        def __init__(self):
+            super().__init__('lane_detector_node')
+            self.declare_parameter('image_topic', '/cam_front/image_raw')
+            self.declare_parameter('publish_debug', True)
+            topic = self.get_parameter('image_topic').value
+            qos = QoSProfile(reliability=QoSReliabilityPolicy.BEST_EFFORT,
+                             history=QoSHistoryPolicy.KEEP_LAST, depth=1)
+            self.bridge = CvBridge()
+            self.det = LaneDetectorCV()
+            self.sub = self.create_subscription(Image, topic, self.cb, qos)
+            self.pub = self.create_publisher(LaneInfo, 'yolov8_lane_info', 1)
+            self.pub_dbg = self.create_publisher(Image, 'lane_debug_image', 1)
+
+        def cb(self, msg: Image):
+            try:
+                bgr = self.bridge.imgmsg_to_cv2(msg, desired_encoding='bgr8')
+                targets, debug = self.det.detect(bgr)
+                out = LaneInfo()
+                for (x, y) in targets:
+                    tp = TargetPoint()
+                    tp.target_x, tp.target_y = int(x), int(y)
+                    out.target_points.append(tp)
+                self.pub.publish(out)
+                if self.get_parameter('publish_debug').value:
+                    self.pub_dbg.publish(self.bridge.cv2_to_imgmsg(debug, 'bgr8'))
+            except Exception as e:   # 리뷰(2차)#5: 깨진 프레임 1장 = 노드 사망 방지
+                self.get_logger().error(f'lane cb 예외(계속 진행): {e}')
+
+    rclpy.init()
+    node = LaneDetectorNode()
+    try:
+        rclpy.spin(node)
+    except KeyboardInterrupt:
+        pass
+    finally:
+        node.destroy_node()
+        rclpy.shutdown()
+
+
+# ========================= 오프라인 테스트 =========================
+def test_main(img_path, out_path, src_frac=None):
+    bgr = cv2.imread(img_path)
+    if bgr is None:
+        print(f'이미지를 열 수 없음: {img_path}')
+        return 1
+    det = LaneDetectorCV(src_frac=src_frac)
+    targets, debug = det.detect(bgr)
+    print(f'target_points ({len(targets)}개, BEV px, 아래→위): {targets}')
+
+    # 시각화: 원본에 src 사다리꼴 + BEV 디버그를 나란히 저장
+    h, w = bgr.shape[:2]
+    vis = bgr.copy()
+    pts = np.int32([[fx * w, fy * h] for fx, fy in det.src_frac])
+    cv2.polylines(vis, [pts], True, (0, 0, 255), 2)
+    vis = cv2.resize(vis, (int(w * BEV_H / h), BEV_H))
+    canvas = np.hstack([vis, debug])
+    cv2.imwrite(out_path, canvas)
+    print(f'저장: {out_path}  (좌: 원본+src영역, 우: BEV+윈도우+타겟점)')
+    return 0
+
+
+# ==================== 방어장치 셀프테스트 (ROS/이미지 불필요) ====================
+def selftest():
+    """방어장치(A x-밴드, B 프레임간 점프 클램프, C 좌우 폭 일관성)의 순수 로직을
+    합성 입력으로 검증한다. 정상 프레임 무회귀는 '--test <이미지>'로 별도 확인
+    (steering1에서 baseline 타겟점과 완전 일치)."""
+    det = LaneDetectorCV()
+    W = det.bev_w
+    checks = []
+
+    def check(name, ok):
+        checks.append(ok)
+        print(f"[{'OK' if ok else 'X '}] {name}")
+
+    # --- (A) x-밴드: BEV 가장자리(차로 밖) 흰 물체 peak는 base로 안 잡힘 ---
+    hist = np.zeros(W)
+    hist[2] = 100
+    _, ok = det._resolve_base(hist, BASE_L_X_RANGE, None, "_lost_l")
+    check("(A) 밴드 밖(가장자리) 흰 물체 peak 무시", not ok)
+
+    hist = np.zeros(W)
+    hist[80] = 100
+    x, ok = det._resolve_base(hist, BASE_L_X_RANGE, None, "_lost_l")
+    check("(A) 밴드 안 차선 peak는 정상 검출", ok and x == 80)
+
+    # --- (B) 점프 클램프: 급점프 1회는 이전 base 유지, 지속되면 새 base 수용 ---
+    prev = 80
+    jump = prev + BASE_MAX_JUMP_PX + 20
+    hist = np.zeros(W)
+    hist[jump] = 100
+    det._lost_l = 0
+    x, ok = det._resolve_base(hist, BASE_L_X_RANGE, prev, "_lost_l")
+    check("(B) 급점프 1회는 노이즈로 보고 이전 base 유지", ok and x == prev)
+    det._lost_l = 0
+    accepted = any(
+        det._resolve_base(hist, BASE_L_X_RANGE, prev, "_lost_l")[0] == jump
+        for _ in range(BASE_LOST_RESET + 2))
+    check("(B) 급점프 지속 시 새 base 수용(차선변경/급커브 대비)", accepted)
+
+    # --- (C) 좌우 폭 일관성: 정상 폭이면 중앙, 불일치면 연속적인 쪽만 신뢰 ---
+    det.prev_lx, det.prev_rx = 100, 100 + LANE_WIDTH_PX
+    good = det._fuse_lr(100, 100 + LANE_WIDTH_PX)
+    check("(C) 정상 폭이면 좌우 중앙 채택", good == 100 + LANE_WIDTH_PX // 2)
+    # 왼쪽이 주차선처럼 안쪽으로 튀어 폭이 깨짐 → base 유지된 우측만 신뢰
+    noisy = det._fuse_lr(100 + LANE_WIDTH_PX - 40, 100 + LANE_WIDTH_PX)
+    check("(C) 폭 불일치 시 base에 가까운 쪽만 신뢰(반대쪽 노이즈 무시)",
+          noisy == (100 + LANE_WIDTH_PX) - LANE_WIDTH_PX // 2)
+
+    passed = sum(checks)
+    print(f"{passed}/{len(checks)} 통과")
+    return 0 if passed == len(checks) else 1
+
+
+if __name__ == '__main__':
+    if '--selftest' in sys.argv:
+        sys.exit(selftest())
+    if '--test' in sys.argv:
+        i = sys.argv.index('--test')
+        img = sys.argv[i + 1]
+        out = 'lane_test_out.jpg'
+        if '--out' in sys.argv:
+            out = sys.argv[sys.argv.index('--out') + 1]
+        src = None
+        if '--src' in sys.argv:  # fx1,fy1,...,fx4,fy4 (좌하,좌상,우상,우하)
+            vals = [float(v) for v in sys.argv[sys.argv.index('--src') + 1].split(',')]
+            src = [(vals[i], vals[i + 1]) for i in range(0, 8, 2)]
+        sys.exit(test_main(img, out, src))
+    ros_main()

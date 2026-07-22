@@ -1,0 +1,1 @@
+camera_perception_pkg:cv_bridge:interfaces_pkg:python3-numpy:python3-opencv:python3-serial:rclpy:rqt_image_view:sensor_msgs:sllidar_ros2:std_msgs:tf2_ros:usb_cam

@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>adc_missions</name>
+  <version>0.1.0</version>
+  <description>2026 AI 자율주행 경진대회 미션 노드 통합 패키지 (차선/장애물/신호등/주차 + 시리얼브릿지)</description>
+  <maintainer email="pch751pch@gmail.com">hyun</maintainer>
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>cv_bridge</depend>
+  <depend>interfaces_pkg</depend>   <!-- ros2_book 워크스페이스에서 함께 빌드 -->
+
+  <exec_depend>usb_cam</exec_depend>
+  <exec_depend>sllidar_ros2</exec_depend>
+  <exec_depend>camera_perception_pkg</exec_depend>  <!-- yolov8_node (미션2/3), 번들에 포함 -->
+  <exec_depend>rqt_image_view</exec_depend>  <!-- 카메라/차선 뷰어 자동 실행 -->
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>python3-serial</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

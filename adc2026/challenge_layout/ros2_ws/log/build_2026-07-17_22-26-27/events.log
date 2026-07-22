@@ -1,0 +1,887 @@
+[0.000000] (-) TimerEvent: {}
+[0.000186] (camera_perception_pkg) JobQueued: {'identifier': 'camera_perception_pkg', 'dependencies': OrderedDict()}
+[0.000344] (interfaces_pkg) JobQueued: {'identifier': 'interfaces_pkg', 'dependencies': OrderedDict()}
+[0.000383] (adc_missions) JobQueued: {'identifier': 'adc_missions', 'dependencies': OrderedDict([('camera_perception_pkg', '/home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg'), ('interfaces_pkg', '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg')])}
+[0.000403] (camera_perception_pkg) JobStarted: {'identifier': 'camera_perception_pkg'}
+[0.008944] (interfaces_pkg) JobStarted: {'identifier': 'interfaces_pkg'}
+[0.098916] (-) TimerEvent: {}
+[0.199169] (-) TimerEvent: {}
+[0.268583] (interfaces_pkg) JobProgress: {'identifier': 'interfaces_pkg', 'progress': 'cmake'}
+[0.269163] (interfaces_pkg) Command: {'cmd': ['/usr/bin/cmake', '/home/chyun/adc2026/challenge_layout/ros2_ws/src/interfaces_pkg', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg'], 'cwd': '/home/chyun/adc2026/challenge_layout/ros2_ws/build/interfaces_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'chyun'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/chyun'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/chyun'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1059'), ('SYSTEMD_EXEC_PID', '1213'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('_CONDA_ROOT', '/home/chyun/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '28091'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'chyun'), ('JOURNAL_STREAM', '8:8186'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'chyun'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/chyun/miniconda3/condabin:/opt/ros/humble/bin:/home/chyun/.local/bin:/home/chyun/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/chyun-950XBE:@/tmp/.ICE-unix/1181,unix/chyun-950XBE:/tmp/.ICE-unix/1181'), ('INVOCATION_ID', '358704139b2f41e2a8e44fc9281d93ab'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.7IKNS3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/chyun/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:a90a2d38-0f6a-4542-9b85-0c4eb98bcd6e'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/chyun/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/chyun/adc2026/challenge_layout/ros2_ws/build/interfaces_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/chyun/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.299331] (-) TimerEvent: {}
+[0.355341] (interfaces_pkg) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.399434] (-) TimerEvent: {}
+[0.439824] (interfaces_pkg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.447402] (interfaces_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.499558] (-) TimerEvent: {}
+[0.513444] (interfaces_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.521415] (interfaces_pkg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.521816] (interfaces_pkg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.522457] (interfaces_pkg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.526378] (interfaces_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.598971] (interfaces_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.599605] (-) TimerEvent: {}
+[0.605721] (interfaces_pkg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.606028] (interfaces_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.606497] (interfaces_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.610745] (interfaces_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.699788] (-) TimerEvent: {}
+[0.757411] (interfaces_pkg) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.799925] (-) TimerEvent: {}
+[0.819799] (interfaces_pkg) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.850711] (interfaces_pkg) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.854244] (interfaces_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.863337] (interfaces_pkg) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.900012] (-) TimerEvent: {}
+[0.910879] (interfaces_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.954302] (interfaces_pkg) StdoutLine: {'line': b'-- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[0.986126] (interfaces_pkg) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[1.000148] (-) TimerEvent: {}
+[1.019566] (camera_perception_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/chyun/adc2026/challenge_layout/ros2_ws/build/camera_perception_pkg/build', '--no-deps', 'symlink_data'], 'cwd': '/home/chyun/adc2026/challenge_layout/ros2_ws/build/camera_perception_pkg', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'chyun', 'LC_TIME': 'ko_KR.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/chyun', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/chyun', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ko_KR.UTF-8', 'MANAGERPID': '1059', 'SYSTEMD_EXEC_PID': '1213', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', '_CONDA_ROOT': '/home/chyun/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '28091', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'chyun', 'JOURNAL_STREAM': '8:8186', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'chyun', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/chyun/miniconda3/condabin:/opt/ros/humble/bin:/home/chyun/.local/bin:/home/chyun/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/chyun-950XBE:@/tmp/.ICE-unix/1181,unix/chyun-950XBE:/tmp/.ICE-unix/1181', 'INVOCATION_ID': '358704139b2f41e2a8e44fc9281d93ab', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ko_KR.UTF-8', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'IBUS_DISABLE_SNOOPER': '1', 'LC_TELEPHONE': 'ko_KR.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.7IKNS3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '1', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/chyun/miniconda3/bin/python', 'SHELL': '/bin/bash', 'LC_NAME': 'ko_KR.UTF-8', 'TERMINATOR_UUID': 'urn:uuid:a90a2d38-0f6a-4542-9b85-0c4eb98bcd6e', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ko_KR.UTF-8', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/chyun/miniconda3/bin/conda', 'LC_IDENTIFICATION': 'ko_KR.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/chyun/adc2026/challenge_layout/ros2_ws/build/camera_perception_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/chyun/miniconda3/bin/conda', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/chyun/adc2026/challenge_layout/ros2_ws/build/camera_perception_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ko_KR.UTF-8', 'LC_PAPER': 'ko_KR.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[1.100241] (-) TimerEvent: {}
+[1.200580] (-) TimerEvent: {}
+[1.284753] (camera_perception_pkg) StdoutLine: {'line': b'running develop\n'}
+[1.300692] (-) TimerEvent: {}
+[1.348936] (interfaces_pkg) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.400823] (-) TimerEvent: {}
+[1.465197] (camera_perception_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[1.465382] (camera_perception_pkg) StdoutLine: {'line': b'creating camera_perception_pkg.egg-info\n'}
+[1.465520] (camera_perception_pkg) StdoutLine: {'line': b'writing camera_perception_pkg.egg-info/PKG-INFO\n'}
+[1.465802] (camera_perception_pkg) StdoutLine: {'line': b'writing dependency_links to camera_perception_pkg.egg-info/dependency_links.txt\n'}
+[1.465951] (camera_perception_pkg) StdoutLine: {'line': b'writing entry points to camera_perception_pkg.egg-info/entry_points.txt\n'}
+[1.466114] (camera_perception_pkg) StdoutLine: {'line': b'writing requirements to camera_perception_pkg.egg-info/requires.txt\n'}
+[1.466217] (camera_perception_pkg) StdoutLine: {'line': b'writing top-level names to camera_perception_pkg.egg-info/top_level.txt\n'}
+[1.466374] (camera_perception_pkg) StdoutLine: {'line': b"writing manifest file 'camera_perception_pkg.egg-info/SOURCES.txt'\n"}
+[1.468461] (camera_perception_pkg) StdoutLine: {'line': b"reading manifest file 'camera_perception_pkg.egg-info/SOURCES.txt'\n"}
+[1.468995] (camera_perception_pkg) StdoutLine: {'line': b"writing manifest file 'camera_perception_pkg.egg-info/SOURCES.txt'\n"}
+[1.470289] (camera_perception_pkg) StdoutLine: {'line': b'running build_ext\n'}
+[1.470467] (camera_perception_pkg) StdoutLine: {'line': b'Creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/lib/python3.10/site-packages/camera-perception-pkg.egg-link (link to .)\n'}
+[1.471196] (camera_perception_pkg) StdoutLine: {'line': b'Installing image_publisher_node script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/lib/camera_perception_pkg\n'}
+[1.471332] (camera_perception_pkg) StdoutLine: {'line': b'Installing lane_info_extractor_node script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/lib/camera_perception_pkg\n'}
+[1.471443] (camera_perception_pkg) StdoutLine: {'line': b'Installing traffic_light_detector_node script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/lib/camera_perception_pkg\n'}
+[1.471538] (camera_perception_pkg) StdoutLine: {'line': b'Installing yolov8_node script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/lib/camera_perception_pkg\n'}
+[1.471642] (camera_perception_pkg) StdoutLine: {'line': b'\n'}
+[1.471698] (camera_perception_pkg) StdoutLine: {'line': b'Installed /home/chyun/adc2026/challenge_layout/ros2_ws/build/camera_perception_pkg\n'}
+[1.471762] (camera_perception_pkg) StdoutLine: {'line': b'running symlink_data\n'}
+[1.471867] (camera_perception_pkg) StdoutLine: {'line': b'creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/share/ament_index\n'}
+[1.471959] (camera_perception_pkg) StdoutLine: {'line': b'creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/share/ament_index/resource_index\n'}
+[1.472013] (camera_perception_pkg) StdoutLine: {'line': b'creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/share/ament_index/resource_index/packages\n'}
+[1.472063] (camera_perception_pkg) StdoutLine: {'line': b'symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/camera_perception_pkg/resource/camera_perception_pkg -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/share/ament_index/resource_index/packages\n'}
+[1.472114] (camera_perception_pkg) StdoutLine: {'line': b'symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/camera_perception_pkg/package.xml -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/share/camera_perception_pkg\n'}
+[1.500943] (-) TimerEvent: {}
+[1.503731] (camera_perception_pkg) CommandEnded: {'returncode': 0}
+[1.515440] (camera_perception_pkg) JobEnded: {'identifier': 'camera_perception_pkg', 'rc': 0}
+[1.576753] (interfaces_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.601047] (-) TimerEvent: {}
+[1.701305] (-) TimerEvent: {}
+[1.801630] (-) TimerEvent: {}
+[1.875100] (interfaces_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.893217] (interfaces_pkg) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[1.894947] (interfaces_pkg) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.901726] (-) TimerEvent: {}
+[1.918027] (interfaces_pkg) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[1.918161] (interfaces_pkg) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.918210] (interfaces_pkg) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.918254] (interfaces_pkg) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.935896] (interfaces_pkg) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[2.001871] (-) TimerEvent: {}
+[2.075807] (interfaces_pkg) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.102000] (-) TimerEvent: {}
+[2.128125] (interfaces_pkg) StdoutLine: {'line': b'-- Generating done\n'}
+[2.141169] (interfaces_pkg) StdoutLine: {'line': b'-- Build files have been written to: /home/chyun/adc2026/challenge_layout/ros2_ws/build/interfaces_pkg\n'}
+[2.147850] (interfaces_pkg) CommandEnded: {'returncode': 0}
+[2.148483] (interfaces_pkg) JobProgress: {'identifier': 'interfaces_pkg', 'progress': 'build'}
+[2.149180] (interfaces_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/chyun/adc2026/challenge_layout/ros2_ws/build/interfaces_pkg', '--', '-j8', '-l8'], 'cwd': '/home/chyun/adc2026/challenge_layout/ros2_ws/build/interfaces_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'chyun'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/chyun'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/chyun'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1059'), ('SYSTEMD_EXEC_PID', '1213'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('_CONDA_ROOT', '/home/chyun/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '28091'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'chyun'), ('JOURNAL_STREAM', '8:8186'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'chyun'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/chyun/miniconda3/condabin:/opt/ros/humble/bin:/home/chyun/.local/bin:/home/chyun/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/chyun-950XBE:@/tmp/.ICE-unix/1181,unix/chyun-950XBE:/tmp/.ICE-unix/1181'), ('INVOCATION_ID', '358704139b2f41e2a8e44fc9281d93ab'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.7IKNS3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/chyun/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:a90a2d38-0f6a-4542-9b85-0c4eb98bcd6e'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/chyun/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/chyun/adc2026/challenge_layout/ros2_ws/build/interfaces_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/chyun/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[2.185248] (interfaces_pkg) StdoutLine: {'line': b'[  0%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[2.193897] (interfaces_pkg) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[2.194045] (interfaces_pkg) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[2.202103] (-) TimerEvent: {}
+[2.203896] (interfaces_pkg) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_symlink_interfaces_pkg\n'}
+[2.302224] (-) TimerEvent: {}
+[2.402645] (-) TimerEvent: {}
+[2.471126] (interfaces_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[2.471713] (interfaces_pkg) StdoutLine: {'line': b'creating interfaces_pkg.egg-info\n'}
+[2.471948] (interfaces_pkg) StdoutLine: {'line': b'writing interfaces_pkg.egg-info/PKG-INFO\n'}
+[2.472126] (interfaces_pkg) StdoutLine: {'line': b'writing dependency_links to interfaces_pkg.egg-info/dependency_links.txt\n'}
+[2.472268] (interfaces_pkg) StdoutLine: {'line': b'writing top-level names to interfaces_pkg.egg-info/top_level.txt\n'}
+[2.472539] (interfaces_pkg) StdoutLine: {'line': b"writing manifest file 'interfaces_pkg.egg-info/SOURCES.txt'\n"}
+[2.474863] (interfaces_pkg) StdoutLine: {'line': b"reading manifest file 'interfaces_pkg.egg-info/SOURCES.txt'\n"}
+[2.475303] (interfaces_pkg) StdoutLine: {'line': b"writing manifest file 'interfaces_pkg.egg-info/SOURCES.txt'\n"}
+[2.502743] (-) TimerEvent: {}
+[2.503003] (interfaces_pkg) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_build_interfaces_pkg_egg\n'}
+[2.602843] (-) TimerEvent: {}
+[2.703146] (-) TimerEvent: {}
+[2.803435] (-) TimerEvent: {}
+[2.903721] (-) TimerEvent: {}
+[2.921209] (interfaces_pkg) StdoutLine: {'line': b'[  1%] Built target interfaces_pkg__rs\n'}
+[3.003816] (-) TimerEvent: {}
+[3.104079] (-) TimerEvent: {}
+[3.204357] (-) TimerEvent: {}
+[3.304635] (-) TimerEvent: {}
+[3.404946] (-) TimerEvent: {}
+[3.505322] (-) TimerEvent: {}
+[3.549960] (interfaces_pkg) StdoutLine: {'line': b'[  1%] Built target interfaces_pkg__cpp\n'}
+[3.556725] (interfaces_pkg) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[3.557136] (interfaces_pkg) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[3.566724] (interfaces_pkg) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.605421] (-) TimerEvent: {}
+[3.688411] (interfaces_pkg) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/pose2_d__functions.c.o\x1b[0m\n'}
+[3.688710] (interfaces_pkg) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/vector2__functions.c.o\x1b[0m\n'}
+[3.688827] (interfaces_pkg) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/point2_d__functions.c.o\x1b[0m\n'}
+[3.689206] (interfaces_pkg) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/bounding_box3_d__functions.c.o\x1b[0m\n'}
+[3.692719] (interfaces_pkg) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/bounding_box2_d__functions.c.o\x1b[0m\n'}
+[3.705609] (-) TimerEvent: {}
+[3.769167] (interfaces_pkg) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/key_point2_d__functions.c.o\x1b[0m\n'}
+[3.769446] (interfaces_pkg) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/mask__functions.c.o\x1b[0m\n'}
+[3.780479] (interfaces_pkg) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/key_point2_d_array__functions.c.o\x1b[0m\n'}
+[3.781057] (interfaces_pkg) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/key_point3_d__functions.c.o\x1b[0m\n'}
+[3.788722] (interfaces_pkg) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/key_point3_d_array__functions.c.o\x1b[0m\n'}
+[3.805711] (-) TimerEvent: {}
+[3.841756] (interfaces_pkg) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/detection__functions.c.o\x1b[0m\n'}
+[3.854473] (interfaces_pkg) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/detection_array__functions.c.o\x1b[0m\n'}
+[3.859745] (interfaces_pkg) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/lane_info__functions.c.o\x1b[0m\n'}
+[3.871403] (interfaces_pkg) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/target_point__functions.c.o\x1b[0m\n'}
+[3.875967] (interfaces_pkg) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/motion_command__functions.c.o\x1b[0m\n'}
+[3.905807] (-) TimerEvent: {}
+[3.923100] (interfaces_pkg) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_c.dir/rosidl_generator_c/interfaces_pkg/msg/detail/path_planning_result__functions.c.o\x1b[0m\n'}
+[3.988040] (interfaces_pkg) StdoutLine: {'line': b'[ 16%] \x1b[32m\x1b[1mLinking C shared library libinterfaces_pkg__rosidl_generator_c.so\x1b[0m\n'}
+[4.005942] (-) TimerEvent: {}
+[4.028850] (interfaces_pkg) StdoutLine: {'line': b'[ 16%] Built target interfaces_pkg__rosidl_generator_c\n'}
+[4.039931] (interfaces_pkg) StdoutLine: {'line': b'[ 18%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[4.040174] (interfaces_pkg) StdoutLine: {'line': b'[ 18%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[4.045940] (interfaces_pkg) StdoutLine: {'line': b'[ 19%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[4.106025] (-) TimerEvent: {}
+[4.206435] (-) TimerEvent: {}
+[4.306741] (-) TimerEvent: {}
+[4.407032] (-) TimerEvent: {}
+[4.507327] (-) TimerEvent: {}
+[4.607639] (-) TimerEvent: {}
+[4.708331] (-) TimerEvent: {}
+[4.808639] (-) TimerEvent: {}
+[4.909352] (-) TimerEvent: {}
+[4.958193] (interfaces_pkg) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/point2_d__type_support.cpp.o\x1b[0m\n'}
+[4.962329] (interfaces_pkg) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/vector2__type_support.cpp.o\x1b[0m\n'}
+[4.963138] (interfaces_pkg) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/pose2_d__type_support.cpp.o\x1b[0m\n'}
+[5.009460] (-) TimerEvent: {}
+[5.112114] (-) TimerEvent: {}
+[5.185407] (interfaces_pkg) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/point2_d__type_support.cpp.o\x1b[0m\n'}
+[5.212219] (-) TimerEvent: {}
+[5.312628] (-) TimerEvent: {}
+[5.413066] (-) TimerEvent: {}
+[5.513464] (-) TimerEvent: {}
+[5.616769] (-) TimerEvent: {}
+[5.618180] (interfaces_pkg) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/point2_d__type_support.cpp.o\x1b[0m\n'}
+[5.676660] (interfaces_pkg) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/vector2__type_support.cpp.o\x1b[0m\n'}
+[5.678554] (interfaces_pkg) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/vector2__type_support.cpp.o\x1b[0m\n'}
+[5.678812] (interfaces_pkg) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/bounding_box2_d__type_support.cpp.o\x1b[0m\n'}
+[5.680642] (interfaces_pkg) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/pose2_d__type_support.cpp.o\x1b[0m\n'}
+[5.716873] (-) TimerEvent: {}
+[5.813743] (interfaces_pkg) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/point2_d__type_support.cpp.o\x1b[0m\n'}
+[5.816971] (-) TimerEvent: {}
+[5.877016] (interfaces_pkg) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/vector2__type_support.cpp.o\x1b[0m\n'}
+[5.917077] (-) TimerEvent: {}
+[5.933777] (interfaces_pkg) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/pose2_d__type_support.cpp.o\x1b[0m\n'}
+[5.989267] (interfaces_pkg) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/bounding_box2_d__type_support.cpp.o\x1b[0m\n'}
+[6.017190] (-) TimerEvent: {}
+[6.062621] (interfaces_pkg) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/bounding_box3_d__type_support.cpp.o\x1b[0m\n'}
+[6.117322] (-) TimerEvent: {}
+[6.123239] (interfaces_pkg) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/pose2_d__type_support.cpp.o\x1b[0m\n'}
+[6.141424] (interfaces_pkg) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/mask__type_support.cpp.o\x1b[0m\n'}
+[6.191816] (interfaces_pkg) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/key_point2_d__type_support.cpp.o\x1b[0m\n'}
+[6.217436] (-) TimerEvent: {}
+[6.235547] (interfaces_pkg) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/key_point2_d_array__type_support.cpp.o\x1b[0m\n'}
+[6.291195] (interfaces_pkg) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/key_point3_d__type_support.cpp.o\x1b[0m\n'}
+[6.317567] (-) TimerEvent: {}
+[6.338540] (interfaces_pkg) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/key_point3_d_array__type_support.cpp.o\x1b[0m\n'}
+[6.343522] (interfaces_pkg) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/detection__type_support.cpp.o\x1b[0m\n'}
+[6.351539] (interfaces_pkg) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/bounding_box3_d__type_support.cpp.o\x1b[0m\n'}
+[6.382459] (interfaces_pkg) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/mask__type_support.cpp.o\x1b[0m\n'}
+[6.387318] (interfaces_pkg) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/key_point2_d__type_support.cpp.o\x1b[0m\n'}
+[6.393523] (interfaces_pkg) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/bounding_box2_d__type_support.cpp.o\x1b[0m\n'}
+[6.407415] (interfaces_pkg) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/detection_array__type_support.cpp.o\x1b[0m\n'}
+[6.417682] (-) TimerEvent: {}
+[6.458779] (interfaces_pkg) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/lane_info__type_support.cpp.o\x1b[0m\n'}
+[6.517841] (-) TimerEvent: {}
+[6.524224] (interfaces_pkg) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/point2_d__type_support_c.cpp.o\x1b[0m\n'}
+[6.524560] (interfaces_pkg) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/motion_command__type_support.cpp.o\x1b[0m\n'}
+[6.530835] (interfaces_pkg) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/point2_d__type_support.c.o\x1b[0m\n'}
+[6.568463] (interfaces_pkg) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/target_point__type_support.cpp.o\x1b[0m\n'}
+[6.581473] (interfaces_pkg) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/vector2__type_support.c.o\x1b[0m\n'}
+[6.610053] (interfaces_pkg) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces_pkg/msg/path_planning_result__type_support.cpp.o\x1b[0m\n'}
+[6.618398] (-) TimerEvent: {}
+[6.621182] (interfaces_pkg) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/bounding_box2_d__type_support.cpp.o\x1b[0m\n'}
+[6.629610] (interfaces_pkg) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/pose2_d__type_support.c.o\x1b[0m\n'}
+[6.685641] (interfaces_pkg) StdoutLine: {'line': b'[ 39%] \x1b[32m\x1b[1mLinking CXX shared library libinterfaces_pkg__rosidl_typesupport_c.so\x1b[0m\n'}
+[6.703468] (interfaces_pkg) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/bounding_box2_d__type_support.c.o\x1b[0m\n'}
+[6.718513] (-) TimerEvent: {}
+[6.781946] (interfaces_pkg) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/bounding_box3_d__type_support.c.o\x1b[0m\n'}
+[6.787487] (interfaces_pkg) StdoutLine: {'line': b'[ 41%] Built target interfaces_pkg__rosidl_typesupport_c\n'}
+[6.811568] (interfaces_pkg) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/key_point2_d_array__type_support.cpp.o\x1b[0m\n'}
+[6.818638] (-) TimerEvent: {}
+[6.919736] (-) TimerEvent: {}
+[6.931626] (interfaces_pkg) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/mask__type_support.c.o\x1b[0m\n'}
+[7.021460] (-) TimerEvent: {}
+[7.048198] (interfaces_pkg) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/key_point2_d__type_support.c.o\x1b[0m\n'}
+[7.102795] (interfaces_pkg) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/key_point2_d_array__type_support.c.o\x1b[0m\n'}
+[7.118406] (interfaces_pkg) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/bounding_box3_d__type_support.cpp.o\x1b[0m\n'}
+[7.125355] (interfaces_pkg) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/key_point3_d__type_support.cpp.o\x1b[0m\n'}
+[7.125619] (-) TimerEvent: {}
+[7.175872] (interfaces_pkg) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/vector2__type_support_c.cpp.o\x1b[0m\n'}
+[7.185966] (interfaces_pkg) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/key_point3_d__type_support.c.o\x1b[0m\n'}
+[7.193786] (interfaces_pkg) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/key_point3_d_array__type_support.c.o\x1b[0m\n'}
+[7.196602] (interfaces_pkg) StdoutLine: {'line': b'[ 49%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/bounding_box3_d__type_support.cpp.o\x1b[0m\n'}
+[7.209395] (interfaces_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/mask__type_support.cpp.o\x1b[0m\n'}
+[7.225745] (-) TimerEvent: {}
+[7.264647] (interfaces_pkg) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/mask__type_support.cpp.o\x1b[0m\n'}
+[7.270542] (interfaces_pkg) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/detection__type_support.c.o\x1b[0m\n'}
+[7.325870] (-) TimerEvent: {}
+[7.355402] (interfaces_pkg) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/detection_array__type_support.c.o\x1b[0m\n'}
+[7.425997] (-) TimerEvent: {}
+[7.483930] (interfaces_pkg) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/lane_info__type_support.c.o\x1b[0m\n'}
+[7.528360] (-) TimerEvent: {}
+[7.585216] (interfaces_pkg) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/motion_command__type_support.c.o\x1b[0m\n'}
+[7.630369] (-) TimerEvent: {}
+[7.698395] (interfaces_pkg) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/target_point__type_support.c.o\x1b[0m\n'}
+[7.730491] (-) TimerEvent: {}
+[7.768350] (interfaces_pkg) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/key_point2_d__type_support.cpp.o\x1b[0m\n'}
+[7.770598] (interfaces_pkg) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces_pkg/msg/detail/path_planning_result__type_support.c.o\x1b[0m\n'}
+[7.781435] (interfaces_pkg) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/pose2_d__type_support_c.cpp.o\x1b[0m\n'}
+[7.830624] (-) TimerEvent: {}
+[7.859456] (interfaces_pkg) StdoutLine: {'line': b'[ 56%] \x1b[32m\x1b[1mLinking C shared library libinterfaces_pkg__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[7.930746] (-) TimerEvent: {}
+[7.940545] (interfaces_pkg) StdoutLine: {'line': b'[ 56%] Built target interfaces_pkg__rosidl_typesupport_introspection_c\n'}
+[7.960148] (interfaces_pkg) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/key_point3_d_array__type_support.cpp.o\x1b[0m\n'}
+[7.994361] (interfaces_pkg) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/key_point2_d__type_support.cpp.o\x1b[0m\n'}
+[8.030870] (-) TimerEvent: {}
+[8.045174] (interfaces_pkg) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/key_point2_d_array__type_support.cpp.o\x1b[0m\n'}
+[8.130992] (-) TimerEvent: {}
+[8.143264] (interfaces_pkg) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/key_point2_d_array__type_support.cpp.o\x1b[0m\n'}
+[8.229968] (interfaces_pkg) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/detection__type_support.cpp.o\x1b[0m\n'}
+[8.233355] (-) TimerEvent: {}
+[8.273200] (interfaces_pkg) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/bounding_box2_d__type_support_c.cpp.o\x1b[0m\n'}
+[8.333477] (-) TimerEvent: {}
+[8.420609] (interfaces_pkg) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/bounding_box3_d__type_support_c.cpp.o\x1b[0m\n'}
+[8.433598] (-) TimerEvent: {}
+[8.534188] (-) TimerEvent: {}
+[8.601135] (interfaces_pkg) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/key_point3_d__type_support.cpp.o\x1b[0m\n'}
+[8.634332] (-) TimerEvent: {}
+[8.734973] (-) TimerEvent: {}
+[8.811367] (interfaces_pkg) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/key_point3_d__type_support.cpp.o\x1b[0m\n'}
+[8.835096] (-) TimerEvent: {}
+[8.937628] (-) TimerEvent: {}
+[9.038034] (-) TimerEvent: {}
+[9.068284] (interfaces_pkg) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/key_point3_d_array__type_support.cpp.o\x1b[0m\n'}
+[9.085462] (interfaces_pkg) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/detection__type_support.cpp.o\x1b[0m\n'}
+[9.138162] (-) TimerEvent: {}
+[9.179072] (interfaces_pkg) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/detection_array__type_support.cpp.o\x1b[0m\n'}
+[9.238300] (-) TimerEvent: {}
+[9.308350] (interfaces_pkg) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/key_point3_d_array__type_support.cpp.o\x1b[0m\n'}
+[9.318360] (interfaces_pkg) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/mask__type_support_c.cpp.o\x1b[0m\n'}
+[9.318699] (interfaces_pkg) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/detection_array__type_support.cpp.o\x1b[0m\n'}
+[9.338419] (-) TimerEvent: {}
+[9.438832] (-) TimerEvent: {}
+[9.465375] (interfaces_pkg) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/lane_info__type_support.cpp.o\x1b[0m\n'}
+[9.538955] (-) TimerEvent: {}
+[9.628177] (interfaces_pkg) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/key_point2_d__type_support_c.cpp.o\x1b[0m\n'}
+[9.639086] (-) TimerEvent: {}
+[9.739535] (-) TimerEvent: {}
+[9.839954] (-) TimerEvent: {}
+[9.941364] (-) TimerEvent: {}
+[10.041760] (-) TimerEvent: {}
+[10.096365] (interfaces_pkg) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/detection__type_support.cpp.o\x1b[0m\n'}
+[10.117433] (interfaces_pkg) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/motion_command__type_support.cpp.o\x1b[0m\n'}
+[10.141888] (-) TimerEvent: {}
+[10.242375] (-) TimerEvent: {}
+[10.266819] (interfaces_pkg) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/key_point2_d_array__type_support_c.cpp.o\x1b[0m\n'}
+[10.343355] (interfaces_pkg) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/detection_array__type_support.cpp.o\x1b[0m\n'}
+[10.343695] (-) TimerEvent: {}
+[10.444056] (-) TimerEvent: {}
+[10.496360] (interfaces_pkg) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/target_point__type_support.cpp.o\x1b[0m\n'}
+[10.544185] (-) TimerEvent: {}
+[10.607764] (interfaces_pkg) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/lane_info__type_support.cpp.o\x1b[0m\n'}
+[10.644320] (-) TimerEvent: {}
+[10.713127] (interfaces_pkg) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/lane_info__type_support.cpp.o\x1b[0m\n'}
+[10.744443] (-) TimerEvent: {}
+[10.844876] (-) TimerEvent: {}
+[10.883216] (interfaces_pkg) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/key_point3_d__type_support_c.cpp.o\x1b[0m\n'}
+[10.883654] (interfaces_pkg) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/motion_command__type_support.cpp.o\x1b[0m\n'}
+[10.948363] (-) TimerEvent: {}
+[11.048786] (-) TimerEvent: {}
+[11.088264] (interfaces_pkg) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/key_point3_d_array__type_support_c.cpp.o\x1b[0m\n'}
+[11.132318] (interfaces_pkg) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/target_point__type_support.cpp.o\x1b[0m\n'}
+[11.148913] (-) TimerEvent: {}
+[11.179389] (interfaces_pkg) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/detection__type_support_c.cpp.o\x1b[0m\n'}
+[11.240564] (interfaces_pkg) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/motion_command__type_support.cpp.o\x1b[0m\n'}
+[11.249037] (-) TimerEvent: {}
+[11.349640] (-) TimerEvent: {}
+[11.450230] (-) TimerEvent: {}
+[11.503453] (interfaces_pkg) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces_pkg/msg/detail/path_planning_result__type_support.cpp.o\x1b[0m\n'}
+[11.550356] (-) TimerEvent: {}
+[11.650920] (-) TimerEvent: {}
+[11.720225] (interfaces_pkg) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/target_point__type_support.cpp.o\x1b[0m\n'}
+[11.751043] (-) TimerEvent: {}
+[11.851595] (-) TimerEvent: {}
+[11.900734] (interfaces_pkg) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces_pkg/msg/path_planning_result__type_support.cpp.o\x1b[0m\n'}
+[11.951723] (-) TimerEvent: {}
+[11.959520] (interfaces_pkg) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces_pkg/msg/detail/dds_fastrtps/path_planning_result__type_support.cpp.o\x1b[0m\n'}
+[11.975791] (interfaces_pkg) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/detection_array__type_support_c.cpp.o\x1b[0m\n'}
+[11.996692] (interfaces_pkg) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/lane_info__type_support_c.cpp.o\x1b[0m\n'}
+[12.026013] (interfaces_pkg) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/motion_command__type_support_c.cpp.o\x1b[0m\n'}
+[12.048519] (interfaces_pkg) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/target_point__type_support_c.cpp.o\x1b[0m\n'}
+[12.053769] (-) TimerEvent: {}
+[12.154164] (-) TimerEvent: {}
+[12.255001] (-) TimerEvent: {}
+[12.355439] (interfaces_pkg) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding CXX object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces_pkg/msg/detail/path_planning_result__type_support_c.cpp.o\x1b[0m\n'}
+[12.355763] (-) TimerEvent: {}
+[12.459630] (-) TimerEvent: {}
+[12.560237] (-) TimerEvent: {}
+[12.660935] (-) TimerEvent: {}
+[12.761501] (-) TimerEvent: {}
+[12.767370] (interfaces_pkg) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking CXX shared library libinterfaces_pkg__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[12.851365] (interfaces_pkg) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX shared library libinterfaces_pkg__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[12.861623] (-) TimerEvent: {}
+[12.886387] (interfaces_pkg) StdoutLine: {'line': b'[ 83%] Built target interfaces_pkg__rosidl_typesupport_cpp\n'}
+[12.961744] (-) TimerEvent: {}
+[12.996484] (interfaces_pkg) StdoutLine: {'line': b'[ 83%] Built target interfaces_pkg__rosidl_typesupport_introspection_cpp\n'}
+[13.048671] (interfaces_pkg) StdoutLine: {'line': b'[ 84%] \x1b[32m\x1b[1mLinking CXX shared library libinterfaces_pkg__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[13.061865] (-) TimerEvent: {}
+[13.108166] (interfaces_pkg) StdoutLine: {'line': b'[ 85%] \x1b[32m\x1b[1mLinking CXX shared library libinterfaces_pkg__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[13.159358] (interfaces_pkg) StdoutLine: {'line': b'[ 85%] Built target interfaces_pkg__rosidl_typesupport_fastrtps_c\n'}
+[13.162004] (-) TimerEvent: {}
+[13.224591] (interfaces_pkg) StdoutLine: {'line': b'[ 85%] Built target interfaces_pkg__rosidl_typesupport_fastrtps_cpp\n'}
+[13.245682] (interfaces_pkg) StdoutLine: {'line': b'[ 85%] Built target interfaces_pkg\n'}
+[13.262140] (-) TimerEvent: {}
+[13.269521] (interfaces_pkg) StdoutLine: {'line': b'[ 86%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[13.362264] (-) TimerEvent: {}
+[13.462514] (-) TimerEvent: {}
+[13.562794] (-) TimerEvent: {}
+[13.663051] (-) TimerEvent: {}
+[13.763297] (-) TimerEvent: {}
+[13.863606] (-) TimerEvent: {}
+[13.963886] (-) TimerEvent: {}
+[14.064150] (-) TimerEvent: {}
+[14.164392] (-) TimerEvent: {}
+[14.264658] (-) TimerEvent: {}
+[14.364913] (-) TimerEvent: {}
+[14.465223] (-) TimerEvent: {}
+[14.565464] (-) TimerEvent: {}
+[14.665737] (-) TimerEvent: {}
+[14.765988] (-) TimerEvent: {}
+[14.866259] (-) TimerEvent: {}
+[14.966509] (-) TimerEvent: {}
+[15.066785] (-) TimerEvent: {}
+[15.167056] (-) TimerEvent: {}
+[15.267329] (-) TimerEvent: {}
+[15.367574] (-) TimerEvent: {}
+[15.467873] (-) TimerEvent: {}
+[15.535573] (interfaces_pkg) StdoutLine: {'line': b'[ 86%] Built target interfaces_pkg__py\n'}
+[15.556410] (interfaces_pkg) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_mask_s.c.o\x1b[0m\n'}
+[15.557435] (interfaces_pkg) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_vector2_s.c.o\x1b[0m\n'}
+[15.557733] (interfaces_pkg) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_point2_d_s.c.o\x1b[0m\n'}
+[15.557883] (interfaces_pkg) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_bounding_box2_d_s.c.o\x1b[0m\n'}
+[15.558023] (interfaces_pkg) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_bounding_box3_d_s.c.o\x1b[0m\n'}
+[15.558793] (interfaces_pkg) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_key_point2_d_s.c.o\x1b[0m\n'}
+[15.561228] (interfaces_pkg) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_pose2_d_s.c.o\x1b[0m\n'}
+[15.567925] (interfaces_pkg) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_key_point2_d_array_s.c.o\x1b[0m\n'}
+[15.568190] (-) TimerEvent: {}
+[15.670370] (-) TimerEvent: {}
+[15.770844] (-) TimerEvent: {}
+[15.792986] (interfaces_pkg) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_key_point3_d_s.c.o\x1b[0m\n'}
+[15.793323] (interfaces_pkg) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_key_point3_d_array_s.c.o\x1b[0m\n'}
+[15.794349] (interfaces_pkg) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_detection_s.c.o\x1b[0m\n'}
+[15.796664] (interfaces_pkg) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_detection_array_s.c.o\x1b[0m\n'}
+[15.801805] (interfaces_pkg) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_motion_command_s.c.o\x1b[0m\n'}
+[15.804179] (interfaces_pkg) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_lane_info_s.c.o\x1b[0m\n'}
+[15.813208] (interfaces_pkg) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_target_point_s.c.o\x1b[0m\n'}
+[15.814598] (interfaces_pkg) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_generator_py.dir/rosidl_generator_py/interfaces_pkg/msg/_path_planning_result_s.c.o\x1b[0m\n'}
+[15.870971] (-) TimerEvent: {}
+[15.971534] (-) TimerEvent: {}
+[16.075560] (-) TimerEvent: {}
+[16.090821] (interfaces_pkg) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/interfaces_pkg/libinterfaces_pkg__rosidl_generator_py.so\x1b[0m\n'}
+[16.152381] (interfaces_pkg) StdoutLine: {'line': b'[ 97%] Built target interfaces_pkg__rosidl_generator_py\n'}
+[16.175713] (-) TimerEvent: {}
+[16.177386] (interfaces_pkg) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/interfaces_pkg/_interfaces_pkg_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[16.177694] (interfaces_pkg) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/interfaces_pkg/_interfaces_pkg_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[16.177876] (interfaces_pkg) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding C object CMakeFiles/interfaces_pkg__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/interfaces_pkg/_interfaces_pkg_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[16.275834] (-) TimerEvent: {}
+[16.376207] (-) TimerEvent: {}
+[16.387641] (interfaces_pkg) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/interfaces_pkg/interfaces_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[16.387982] (interfaces_pkg) StdoutLine: {'line': b'[ 99%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/interfaces_pkg/interfaces_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[16.391547] (interfaces_pkg) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/interfaces_pkg/interfaces_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[16.441512] (interfaces_pkg) StdoutLine: {'line': b'[100%] Built target interfaces_pkg__rosidl_typesupport_introspection_c__pyext\n'}
+[16.452318] (interfaces_pkg) StdoutLine: {'line': b'[100%] Built target interfaces_pkg__rosidl_typesupport_c__pyext\n'}
+[16.456072] (interfaces_pkg) StdoutLine: {'line': b'[100%] Built target interfaces_pkg__rosidl_typesupport_fastrtps_c__pyext\n'}
+[16.470908] (interfaces_pkg) CommandEnded: {'returncode': 0}
+[16.472291] (interfaces_pkg) JobProgress: {'identifier': 'interfaces_pkg', 'progress': 'install'}
+[16.476317] (-) TimerEvent: {}
+[16.482178] (interfaces_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/chyun/adc2026/challenge_layout/ros2_ws/build/interfaces_pkg'], 'cwd': '/home/chyun/adc2026/challenge_layout/ros2_ws/build/interfaces_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'chyun'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/chyun'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/chyun'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1059'), ('SYSTEMD_EXEC_PID', '1213'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('_CONDA_ROOT', '/home/chyun/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '28091'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'chyun'), ('JOURNAL_STREAM', '8:8186'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'chyun'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/chyun/miniconda3/condabin:/opt/ros/humble/bin:/home/chyun/.local/bin:/home/chyun/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/chyun-950XBE:@/tmp/.ICE-unix/1181,unix/chyun-950XBE:/tmp/.ICE-unix/1181'), ('INVOCATION_ID', '358704139b2f41e2a8e44fc9281d93ab'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.7IKNS3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/chyun/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:a90a2d38-0f6a-4542-9b85-0c4eb98bcd6e'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/chyun/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/chyun/adc2026/challenge_layout/ros2_ws/build/interfaces_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/chyun/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[16.490432] (interfaces_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[16.491324] (interfaces_pkg) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[16.491724] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/ament_index/resource_index/rosidl_interfaces/interfaces_pkg\n'}
+[16.503697] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/bounding_box2_d.h\n'}
+[16.513325] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/bounding_box3_d.h\n'}
+[16.522690] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box2_d__functions.h\n'}
+[16.532871] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box2_d__struct.h\n'}
+[16.542466] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box2_d__type_support.h\n'}
+[16.551790] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box3_d__functions.h\n'}
+[16.560830] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box3_d__struct.h\n'}
+[16.571199] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box3_d__type_support.h\n'}
+[16.576441] (-) TimerEvent: {}
+[16.580028] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection__functions.h\n'}
+[16.588890] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection__struct.h\n'}
+[16.598740] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection__type_support.h\n'}
+[16.608145] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection_array__functions.h\n'}
+[16.616591] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection_array__struct.h\n'}
+[16.625115] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection_array__type_support.h\n'}
+[16.634393] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d__functions.h\n'}
+[16.643453] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d__struct.h\n'}
+[16.653134] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d__type_support.h\n'}
+[16.662051] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d_array__functions.h\n'}
+[16.672080] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d_array__struct.h\n'}
+[16.676532] (-) TimerEvent: {}
+[16.681290] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d_array__type_support.h\n'}
+[16.689881] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d__functions.h\n'}
+[16.698772] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d__struct.h\n'}
+[16.708036] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d__type_support.h\n'}
+[16.716449] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d_array__functions.h\n'}
+[16.724500] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d_array__struct.h\n'}
+[16.732998] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d_array__type_support.h\n'}
+[16.742122] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/lane_info__functions.h\n'}
+[16.750697] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/lane_info__struct.h\n'}
+[16.759851] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/lane_info__type_support.h\n'}
+[16.770052] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/mask__functions.h\n'}
+[16.776670] (-) TimerEvent: {}
+[16.779334] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/mask__struct.h\n'}
+[16.793328] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/mask__type_support.h\n'}
+[16.804002] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/motion_command__functions.h\n'}
+[16.816758] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/motion_command__struct.h\n'}
+[16.825737] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/motion_command__type_support.h\n'}
+[16.839477] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/path_planning_result__functions.h\n'}
+[16.851796] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/path_planning_result__struct.h\n'}
+[16.861826] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/path_planning_result__type_support.h\n'}
+[16.876790] (-) TimerEvent: {}
+[16.877780] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/point2_d__functions.h\n'}
+[16.890034] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/point2_d__struct.h\n'}
+[16.899509] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/point2_d__type_support.h\n'}
+[16.915616] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/pose2_d__functions.h\n'}
+[16.929932] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/pose2_d__struct.h\n'}
+[16.943729] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/pose2_d__type_support.h\n'}
+[16.958444] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/target_point__functions.h\n'}
+[16.971492] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/target_point__struct.h\n'}
+[16.976902] (-) TimerEvent: {}
+[16.984679] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/target_point__type_support.h\n'}
+[16.997763] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/vector2__functions.h\n'}
+[17.011456] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/vector2__struct.h\n'}
+[17.023342] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/vector2__type_support.h\n'}
+[17.034175] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detection.h\n'}
+[17.047503] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detection_array.h\n'}
+[17.059663] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/key_point2_d.h\n'}
+[17.070212] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/key_point2_d_array.h\n'}
+[17.077077] (-) TimerEvent: {}
+[17.082564] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/key_point3_d.h\n'}
+[17.092937] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/key_point3_d_array.h\n'}
+[17.105928] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/lane_info.h\n'}
+[17.116268] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/mask.h\n'}
+[17.125610] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/motion_command.h\n'}
+[17.136425] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/path_planning_result.h\n'}
+[17.145954] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/point2_d.h\n'}
+[17.154928] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/pose2_d.h\n'}
+[17.165001] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/rosidl_generator_c__visibility_control.h\n'}
+[17.175099] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/target_point.h\n'}
+[17.177154] (-) TimerEvent: {}
+[17.184293] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/vector2.h\n'}
+[17.193904] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/environment/library_path.sh\n'}
+[17.204883] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/environment/library_path.dsv\n'}
+[17.216533] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box2_d__rosidl_typesupport_fastrtps_c.h\n'}
+[17.226675] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box3_d__rosidl_typesupport_fastrtps_c.h\n'}
+[17.238455] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection__rosidl_typesupport_fastrtps_c.h\n'}
+[17.248339] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection_array__rosidl_typesupport_fastrtps_c.h\n'}
+[17.258257] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d__rosidl_typesupport_fastrtps_c.h\n'}
+[17.269929] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d_array__rosidl_typesupport_fastrtps_c.h\n'}
+[17.277303] (-) TimerEvent: {}
+[17.280507] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d__rosidl_typesupport_fastrtps_c.h\n'}
+[17.289364] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d_array__rosidl_typesupport_fastrtps_c.h\n'}
+[17.298589] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/lane_info__rosidl_typesupport_fastrtps_c.h\n'}
+[17.308978] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/mask__rosidl_typesupport_fastrtps_c.h\n'}
+[17.318464] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/motion_command__rosidl_typesupport_fastrtps_c.h\n'}
+[17.329596] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/path_planning_result__rosidl_typesupport_fastrtps_c.h\n'}
+[17.339314] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/point2_d__rosidl_typesupport_fastrtps_c.h\n'}
+[17.348105] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/pose2_d__rosidl_typesupport_fastrtps_c.h\n'}
+[17.357228] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/target_point__rosidl_typesupport_fastrtps_c.h\n'}
+[17.366839] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/vector2__rosidl_typesupport_fastrtps_c.h\n'}
+[17.375758] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[17.377471] (-) TimerEvent: {}
+[17.385094] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box2_d__rosidl_typesupport_introspection_c.h\n'}
+[17.395221] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box3_d__rosidl_typesupport_introspection_c.h\n'}
+[17.404141] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection__rosidl_typesupport_introspection_c.h\n'}
+[17.412956] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection_array__rosidl_typesupport_introspection_c.h\n'}
+[17.422049] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d__rosidl_typesupport_introspection_c.h\n'}
+[17.430728] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d_array__rosidl_typesupport_introspection_c.h\n'}
+[17.439677] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d__rosidl_typesupport_introspection_c.h\n'}
+[17.448261] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d_array__rosidl_typesupport_introspection_c.h\n'}
+[17.456471] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/lane_info__rosidl_typesupport_introspection_c.h\n'}
+[17.466820] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/mask__rosidl_typesupport_introspection_c.h\n'}
+[17.476079] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/motion_command__rosidl_typesupport_introspection_c.h\n'}
+[17.477549] (-) TimerEvent: {}
+[17.484051] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/path_planning_result__rosidl_typesupport_introspection_c.h\n'}
+[17.491782] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/point2_d__rosidl_typesupport_introspection_c.h\n'}
+[17.499845] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/pose2_d__rosidl_typesupport_introspection_c.h\n'}
+[17.509084] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/target_point__rosidl_typesupport_introspection_c.h\n'}
+[17.517502] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/vector2__rosidl_typesupport_introspection_c.h\n'}
+[17.526561] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[17.536225] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/bounding_box2_d.hpp\n'}
+[17.544558] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/bounding_box3_d.hpp\n'}
+[17.553386] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box2_d__builder.hpp\n'}
+[17.563130] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box2_d__struct.hpp\n'}
+[17.571205] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box2_d__traits.hpp\n'}
+[17.577668] (-) TimerEvent: {}
+[17.578677] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box2_d__type_support.hpp\n'}
+[17.586774] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box3_d__builder.hpp\n'}
+[17.595332] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box3_d__struct.hpp\n'}
+[17.603448] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box3_d__traits.hpp\n'}
+[17.611513] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box3_d__type_support.hpp\n'}
+[17.620181] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection__builder.hpp\n'}
+[17.629702] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection__struct.hpp\n'}
+[17.638475] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection__traits.hpp\n'}
+[17.646452] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection__type_support.hpp\n'}
+[17.654146] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection_array__builder.hpp\n'}
+[17.661540] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection_array__struct.hpp\n'}
+[17.669672] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection_array__traits.hpp\n'}
+[17.677632] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection_array__type_support.hpp\n'}
+[17.677783] (-) TimerEvent: {}
+[17.685198] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d__builder.hpp\n'}
+[17.692601] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d__struct.hpp\n'}
+[17.700626] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d__traits.hpp\n'}
+[17.709543] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d__type_support.hpp\n'}
+[17.717612] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d_array__builder.hpp\n'}
+[17.726385] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d_array__struct.hpp\n'}
+[17.734510] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d_array__traits.hpp\n'}
+[17.743775] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d_array__type_support.hpp\n'}
+[17.752146] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d__builder.hpp\n'}
+[17.759760] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d__struct.hpp\n'}
+[17.772268] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d__traits.hpp\n'}
+[17.777919] (-) TimerEvent: {}
+[17.780155] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d__type_support.hpp\n'}
+[17.788172] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d_array__builder.hpp\n'}
+[17.798473] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d_array__struct.hpp\n'}
+[17.809544] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d_array__traits.hpp\n'}
+[17.817767] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d_array__type_support.hpp\n'}
+[17.825698] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/lane_info__builder.hpp\n'}
+[17.838022] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/lane_info__struct.hpp\n'}
+[17.848341] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/lane_info__traits.hpp\n'}
+[17.854754] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/lane_info__type_support.hpp\n'}
+[17.864126] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/mask__builder.hpp\n'}
+[17.873955] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/mask__struct.hpp\n'}
+[17.878033] (-) TimerEvent: {}
+[17.882168] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/mask__traits.hpp\n'}
+[17.891356] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/mask__type_support.hpp\n'}
+[17.903225] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/motion_command__builder.hpp\n'}
+[17.911179] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/motion_command__struct.hpp\n'}
+[17.919712] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/motion_command__traits.hpp\n'}
+[17.929039] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/motion_command__type_support.hpp\n'}
+[17.939260] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/path_planning_result__builder.hpp\n'}
+[17.947690] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/path_planning_result__struct.hpp\n'}
+[17.955749] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/path_planning_result__traits.hpp\n'}
+[17.964084] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/path_planning_result__type_support.hpp\n'}
+[17.973919] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/point2_d__builder.hpp\n'}
+[17.978173] (-) TimerEvent: {}
+[17.982314] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/point2_d__struct.hpp\n'}
+[17.989798] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/point2_d__traits.hpp\n'}
+[17.998157] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/point2_d__type_support.hpp\n'}
+[18.010297] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/pose2_d__builder.hpp\n'}
+[18.018052] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/pose2_d__struct.hpp\n'}
+[18.026558] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/pose2_d__traits.hpp\n'}
+[18.036922] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/pose2_d__type_support.hpp\n'}
+[18.045594] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/target_point__builder.hpp\n'}
+[18.053671] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/target_point__struct.hpp\n'}
+[18.062514] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/target_point__traits.hpp\n'}
+[18.072054] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/target_point__type_support.hpp\n'}
+[18.078335] (-) TimerEvent: {}
+[18.081296] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/vector2__builder.hpp\n'}
+[18.089570] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/vector2__struct.hpp\n'}
+[18.099108] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/vector2__traits.hpp\n'}
+[18.109006] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/vector2__type_support.hpp\n'}
+[18.117658] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detection.hpp\n'}
+[18.126771] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detection_array.hpp\n'}
+[18.136344] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/key_point2_d.hpp\n'}
+[18.144477] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/key_point2_d_array.hpp\n'}
+[18.152927] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/key_point3_d.hpp\n'}
+[18.161617] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/key_point3_d_array.hpp\n'}
+[18.169626] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/lane_info.hpp\n'}
+[18.178164] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/mask.hpp\n'}
+[18.178352] (-) TimerEvent: {}
+[18.186469] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/motion_command.hpp\n'}
+[18.194741] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/path_planning_result.hpp\n'}
+[18.205052] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/point2_d.hpp\n'}
+[18.215053] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/pose2_d.hpp\n'}
+[18.224003] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[18.234268] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/target_point.hpp\n'}
+[18.244008] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/vector2.hpp\n'}
+[18.257191] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box2_d__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.267889] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box3_d__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.276230] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.278581] (-) TimerEvent: {}
+[18.289239] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.301249] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.317442] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.331572] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.347930] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.361543] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/lane_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.378000] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/mask__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.378645] (-) TimerEvent: {}
+[18.395918] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/motion_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.411481] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/path_planning_result__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.428096] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/point2_d__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.440857] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/pose2_d__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.451623] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/target_point__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.462372] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/vector2__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.478771] (-) TimerEvent: {}
+[18.481018] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[18.494596] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box2_d__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.507612] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/bounding_box3_d__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.516725] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.530682] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/detection_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.545970] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.556174] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point2_d_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.567100] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.576679] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/key_point3_d_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.578843] (-) TimerEvent: {}
+[18.588008] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/lane_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.598176] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/mask__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.607615] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/motion_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.617437] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/path_planning_result__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.627495] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/point2_d__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.637107] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/pose2_d__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.646211] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/target_point__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.656296] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/include/interfaces_pkg/interfaces_pkg/msg/detail/vector2__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.666247] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/environment/pythonpath.sh\n'}
+[18.675268] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/environment/pythonpath.dsv\n'}
+[18.678954] (-) TimerEvent: {}
+[18.685210] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[18.695255] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[18.705194] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[18.713765] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[18.727168] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/__init__.py\n'}
+[18.736062] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/_interfaces_pkg_s.ep.rosidl_typesupport_c.c\n'}
+[18.744469] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/_interfaces_pkg_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[18.755079] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/_interfaces_pkg_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[18.764590] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/interfaces_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[18.773512] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/interfaces_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[18.779087] (-) TimerEvent: {}
+[18.783025] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/interfaces_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[18.793480] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/libinterfaces_pkg__rosidl_generator_py.so\n'}
+[18.802830] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/__init__.py\n'}
+[18.811821] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_bounding_box2_d.py\n'}
+[18.822878] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_bounding_box2_d_s.c\n'}
+[18.832552] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_bounding_box3_d.py\n'}
+[18.842003] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_bounding_box3_d_s.c\n'}
+[18.850548] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_detection.py\n'}
+[18.859235] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_detection_array.py\n'}
+[18.867875] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_detection_array_s.c\n'}
+[18.876475] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_detection_s.c\n'}
+[18.879191] (-) TimerEvent: {}
+[18.885773] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_key_point2_d.py\n'}
+[18.895154] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_key_point2_d_array.py\n'}
+[18.903903] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_key_point2_d_array_s.c\n'}
+[18.912108] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_key_point2_d_s.c\n'}
+[18.920188] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_key_point3_d.py\n'}
+[18.927940] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_key_point3_d_array.py\n'}
+[18.936393] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_key_point3_d_array_s.c\n'}
+[18.944331] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_key_point3_d_s.c\n'}
+[18.952421] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_lane_info.py\n'}
+[18.959957] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_lane_info_s.c\n'}
+[18.969047] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_mask.py\n'}
+[18.977266] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_mask_s.c\n'}
+[18.979307] (-) TimerEvent: {}
+[18.985631] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_motion_command.py\n'}
+[18.993303] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_motion_command_s.c\n'}
+[19.001604] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_path_planning_result.py\n'}
+[19.009602] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_path_planning_result_s.c\n'}
+[19.017983] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_point2_d.py\n'}
+[19.026224] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_point2_d_s.c\n'}
+[19.034138] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_pose2_d.py\n'}
+[19.041554] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_pose2_d_s.c\n'}
+[19.050222] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_target_point.py\n'}
+[19.059481] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_target_point_s.c\n'}
+[19.067465] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_vector2.py\n'}
+[19.076441] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_vector2_s.c\n'}
+[19.079365] (-) TimerEvent: {}
+[19.085784] (interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/interfaces_pkg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[19.086053] (interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/interfaces_pkg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[19.086149] (interfaces_pkg) StdoutLine: {'line': b'-- Up-to-date symlink: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/interfaces_pkg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[19.086440] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/ament_index/resource_index/rust_packages/interfaces_pkg\n'}
+[19.095026] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/rust/Cargo.toml\n'}
+[19.103363] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/rust/build.rs\n'}
+[19.111269] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/rust/src/lib.rs\n'}
+[19.120965] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/rust/src/msg.rs\n'}
+[19.129830] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/rust/src/msg/rmw.rs\n'}
+[19.137492] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/Point2D.idl\n'}
+[19.145271] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/Vector2.idl\n'}
+[19.154077] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/Pose2D.idl\n'}
+[19.161920] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/BoundingBox2D.idl\n'}
+[19.169750] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/BoundingBox3D.idl\n'}
+[19.177224] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/Mask.idl\n'}
+[19.179439] (-) TimerEvent: {}
+[19.185563] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/KeyPoint2D.idl\n'}
+[19.193359] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/KeyPoint2DArray.idl\n'}
+[19.201381] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/KeyPoint3D.idl\n'}
+[19.209261] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/KeyPoint3DArray.idl\n'}
+[19.217364] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/Detection.idl\n'}
+[19.225362] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/DetectionArray.idl\n'}
+[19.233187] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/LaneInfo.idl\n'}
+[19.241249] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/MotionCommand.idl\n'}
+[19.248712] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/TargetPoint.idl\n'}
+[19.256178] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/PathPlanningResult.idl\n'}
+[19.263627] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/Point2D.msg\n'}
+[19.271991] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/Vector2.msg\n'}
+[19.279596] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/Pose2D.msg\n'}
+[19.279745] (-) TimerEvent: {}
+[19.287004] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/BoundingBox2D.msg\n'}
+[19.294156] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/BoundingBox3D.msg\n'}
+[19.302390] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/Mask.msg\n'}
+[19.310335] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/KeyPoint2D.msg\n'}
+[19.318219] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/KeyPoint2DArray.msg\n'}
+[19.326129] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/KeyPoint3D.msg\n'}
+[19.333779] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/KeyPoint3DArray.msg\n'}
+[19.341704] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/Detection.msg\n'}
+[19.349103] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/DetectionArray.msg\n'}
+[19.357555] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/LaneInfo.msg\n'}
+[19.364752] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/MotionCommand.msg\n'}
+[19.372017] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/TargetPoint.msg\n'}
+[19.379105] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/msg/PathPlanningResult.msg\n'}
+[19.379860] (-) TimerEvent: {}
+[19.387881] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/ament_index/resource_index/package_run_dependencies/interfaces_pkg\n'}
+[19.395299] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/ament_index/resource_index/parent_prefix_path/interfaces_pkg\n'}
+[19.402424] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/environment/ament_prefix_path.sh\n'}
+[19.409386] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/environment/ament_prefix_path.dsv\n'}
+[19.417099] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/environment/path.sh\n'}
+[19.425262] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/environment/path.dsv\n'}
+[19.432320] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/local_setup.bash\n'}
+[19.440434] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/local_setup.sh\n'}
+[19.447548] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/local_setup.zsh\n'}
+[19.463490] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/local_setup.dsv\n'}
+[19.470803] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/package.dsv\n'}
+[19.477520] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/ament_index/resource_index/packages/interfaces_pkg\n'}
+[19.479968] (-) TimerEvent: {}
+[19.485243] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/rosidl_cmake-extras.cmake\n'}
+[19.492806] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[19.499933] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[19.507796] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[19.514822] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[19.522155] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[19.528861] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[19.536480] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[19.543909] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/interfaces_pkgConfig.cmake\n'}
+[19.551597] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/interfaces_pkgConfig-version.cmake\n'}
+[19.559277] (interfaces_pkg) StdoutLine: {'line': b'-- Symlinking: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/package.xml\n'}
+[19.566542] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_generator_c.so\n'}
+[19.566836] (interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_generator_c.so" to ""\n'}
+[19.566994] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_typesupport_fastrtps_c.so\n'}
+[19.567220] (interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[19.567323] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_typesupport_introspection_c.so\n'}
+[19.567534] (interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_typesupport_introspection_c.so" to ""\n'}
+[19.567615] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_typesupport_c.so\n'}
+[19.567745] (interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_typesupport_c.so" to ""\n'}
+[19.567837] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_typesupport_fastrtps_cpp.so\n'}
+[19.568230] (interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[19.568333] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_typesupport_introspection_cpp.so\n'}
+[19.568745] (interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[19.568950] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_typesupport_cpp.so\n'}
+[19.569033] (interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_typesupport_cpp.so" to ""\n'}
+[19.580098] (-) TimerEvent: {}
+[19.616265] (interfaces_pkg) StdoutLine: {'line': b"Listing '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg'...\n"}
+[19.616414] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/__init__.py'...\n"}
+[19.616476] (interfaces_pkg) StdoutLine: {'line': b"Listing '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg'...\n"}
+[19.616531] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/__init__.py'...\n"}
+[19.616584] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_bounding_box2_d.py'...\n"}
+[19.616636] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_bounding_box3_d.py'...\n"}
+[19.616685] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_detection.py'...\n"}
+[19.616735] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_detection_array.py'...\n"}
+[19.616796] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_key_point2_d.py'...\n"}
+[19.616847] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_key_point2_d_array.py'...\n"}
+[19.616895] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_key_point3_d.py'...\n"}
+[19.616944] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_key_point3_d_array.py'...\n"}
+[19.617017] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_lane_info.py'...\n"}
+[19.617123] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_mask.py'...\n"}
+[19.617226] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_motion_command.py'...\n"}
+[19.617343] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_path_planning_result.py'...\n"}
+[19.617454] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_point2_d.py'...\n"}
+[19.617561] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_pose2_d.py'...\n"}
+[19.617662] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_target_point.py'...\n"}
+[19.617765] (interfaces_pkg) StdoutLine: {'line': b"Compiling '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages/interfaces_pkg/msg/_vector2.py'...\n"}
+[19.621082] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_generator_py.so\n'}
+[19.621375] (interfaces_pkg) StdoutLine: {'line': b'-- Set runtime path of "/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib/libinterfaces_pkg__rosidl_generator_py.so" to ""\n'}
+[19.621554] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/export_interfaces_pkg__rosidl_generator_cExport.cmake\n'}
+[19.621636] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/export_interfaces_pkg__rosidl_generator_cExport-noconfig.cmake\n'}
+[19.621769] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/export_interfaces_pkg__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[19.621962] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/export_interfaces_pkg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[19.622029] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/interfaces_pkg__rosidl_typesupport_introspection_cExport.cmake\n'}
+[19.622126] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/interfaces_pkg__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[19.622215] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/interfaces_pkg__rosidl_typesupport_cExport.cmake\n'}
+[19.622300] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/interfaces_pkg__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[19.622423] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/export_interfaces_pkg__rosidl_generator_cppExport.cmake\n'}
+[19.622548] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/export_interfaces_pkg__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[19.622706] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/export_interfaces_pkg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[19.622870] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/interfaces_pkg__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[19.623037] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/interfaces_pkg__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[19.623138] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/interfaces_pkg__rosidl_typesupport_cppExport.cmake\n'}
+[19.623220] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/interfaces_pkg__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[19.623305] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/export_interfaces_pkg__rosidl_generator_pyExport.cmake\n'}
+[19.623453] (interfaces_pkg) StdoutLine: {'line': b'-- Installing: /home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/share/interfaces_pkg/cmake/export_interfaces_pkg__rosidl_generator_pyExport-noconfig.cmake\n'}
+[19.625792] (interfaces_pkg) CommandEnded: {'returncode': 0}
+[19.644137] (interfaces_pkg) JobEnded: {'identifier': 'interfaces_pkg', 'rc': 0}
+[19.644945] (adc_missions) JobStarted: {'identifier': 'adc_missions'}
+[19.680223] (-) TimerEvent: {}
+[19.780466] (-) TimerEvent: {}
+[19.880748] (-) TimerEvent: {}
+[19.981086] (-) TimerEvent: {}
+[20.081461] (-) TimerEvent: {}
+[20.181706] (-) TimerEvent: {}
+[20.281968] (-) TimerEvent: {}
+[20.382260] (-) TimerEvent: {}
+[20.482523] (-) TimerEvent: {}
+[20.582854] (-) TimerEvent: {}
+[20.683252] (-) TimerEvent: {}
+[20.689030] (adc_missions) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/build', '--no-deps', 'symlink_data'], 'cwd': '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'chyun', 'LC_TIME': 'ko_KR.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/chyun', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/chyun', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ko_KR.UTF-8', 'MANAGERPID': '1059', 'SYSTEMD_EXEC_PID': '1213', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', '_CONDA_ROOT': '/home/chyun/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '28091', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'chyun', 'JOURNAL_STREAM': '8:8186', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'chyun', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/chyun/miniconda3/condabin:/opt/ros/humble/bin:/home/chyun/.local/bin:/home/chyun/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/chyun-950XBE:@/tmp/.ICE-unix/1181,unix/chyun-950XBE:/tmp/.ICE-unix/1181', 'INVOCATION_ID': '358704139b2f41e2a8e44fc9281d93ab', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ko_KR.UTF-8', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'IBUS_DISABLE_SNOOPER': '1', 'LC_TELEPHONE': 'ko_KR.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.7IKNS3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '1', 'AMENT_PREFIX_PATH': '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg:/home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg:/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/chyun/miniconda3/bin/python', 'SHELL': '/bin/bash', 'LC_NAME': 'ko_KR.UTF-8', 'TERMINATOR_UUID': 'urn:uuid:a90a2d38-0f6a-4542-9b85-0c4eb98bcd6e', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ko_KR.UTF-8', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/chyun/miniconda3/bin/conda', 'LC_IDENTIFICATION': 'ko_KR.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/chyun/miniconda3/bin/conda', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg/local/lib/python3.10/dist-packages:/home/chyun/adc2026/challenge_layout/ros2_ws/build/camera_perception_pkg:/home/chyun/adc2026/challenge_layout/ros2_ws/install/camera_perception_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ko_KR.UTF-8', 'LC_PAPER': 'ko_KR.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/chyun/adc2026/challenge_layout/ros2_ws/install/interfaces_pkg'}, 'shell': False}
+[20.783383] (-) TimerEvent: {}
+[20.883675] (-) TimerEvent: {}
+[20.974156] (adc_missions) StdoutLine: {'line': b'running develop\n'}
+[20.983811] (-) TimerEvent: {}
+[21.084106] (-) TimerEvent: {}
+[21.171414] (adc_missions) StdoutLine: {'line': b'running egg_info\n'}
+[21.171562] (adc_missions) StdoutLine: {'line': b'creating adc_missions.egg-info\n'}
+[21.171729] (adc_missions) StdoutLine: {'line': b'writing adc_missions.egg-info/PKG-INFO\n'}
+[21.171882] (adc_missions) StdoutLine: {'line': b'writing dependency_links to adc_missions.egg-info/dependency_links.txt\n'}
+[21.172064] (adc_missions) StdoutLine: {'line': b'writing entry points to adc_missions.egg-info/entry_points.txt\n'}
+[21.172189] (adc_missions) StdoutLine: {'line': b'writing requirements to adc_missions.egg-info/requires.txt\n'}
+[21.172252] (adc_missions) StdoutLine: {'line': b'writing top-level names to adc_missions.egg-info/top_level.txt\n'}
+[21.172418] (adc_missions) StdoutLine: {'line': b"writing manifest file 'adc_missions.egg-info/SOURCES.txt'\n"}
+[21.175243] (adc_missions) StdoutLine: {'line': b"reading manifest file 'adc_missions.egg-info/SOURCES.txt'\n"}
+[21.175877] (adc_missions) StdoutLine: {'line': b"writing manifest file 'adc_missions.egg-info/SOURCES.txt'\n"}
+[21.177045] (adc_missions) StdoutLine: {'line': b'running build_ext\n'}
+[21.177206] (adc_missions) StdoutLine: {'line': b'Creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages/adc-missions.egg-link (link to .)\n'}
+[21.177985] (adc_missions) StdoutLine: {'line': b'Installing lane_detector script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions\n'}
+[21.178195] (adc_missions) StdoutLine: {'line': b'Installing obstacle_avoidance script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions\n'}
+[21.178264] (adc_missions) StdoutLine: {'line': b'Installing parking script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions\n'}
+[21.178374] (adc_missions) StdoutLine: {'line': b'Installing parking_line script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions\n'}
+[21.178436] (adc_missions) StdoutLine: {'line': b'Installing pure_pursuit script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions\n'}
+[21.178492] (adc_missions) StdoutLine: {'line': b'Installing serial_bridge script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions\n'}
+[21.178573] (adc_missions) StdoutLine: {'line': b'Installing traffic_stop_go script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions\n'}
+[21.178634] (adc_missions) StdoutLine: {'line': b'\n'}
+[21.178688] (adc_missions) StdoutLine: {'line': b'Installed /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions\n'}
+[21.178770] (adc_missions) StdoutLine: {'line': b'running symlink_data\n'}
+[21.178834] (adc_missions) StdoutLine: {'line': b'creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/ament_index\n'}
+[21.178890] (adc_missions) StdoutLine: {'line': b'creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/ament_index/resource_index\n'}
+[21.178944] (adc_missions) StdoutLine: {'line': b'creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/ament_index/resource_index/packages\n'}
+[21.179026] (adc_missions) StdoutLine: {'line': b'symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/resource/adc_missions -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/ament_index/resource_index/packages\n'}
+[21.179084] (adc_missions) StdoutLine: {'line': b'symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/package.xml -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions\n'}
+[21.179139] (adc_missions) StdoutLine: {'line': b'creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/launch\n'}
+[21.179192] (adc_missions) StdoutLine: {'line': b'symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/launch/mission4_parking.launch.py -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/launch\n'}
+[21.179269] (adc_missions) StdoutLine: {'line': b'symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/launch/mission2_obstacle.launch.py -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/launch\n'}
+[21.179336] (adc_missions) StdoutLine: {'line': b'symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/launch/common.launch.py -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/launch\n'}
+[21.179388] (adc_missions) StdoutLine: {'line': b'symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/launch/mission3_traffic.launch.py -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/launch\n'}
+[21.179438] (adc_missions) StdoutLine: {'line': b'symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/launch/mission1_timetrial.launch.py -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/launch\n'}
+[21.184192] (-) TimerEvent: {}
+[21.206106] (adc_missions) CommandEnded: {'returncode': 0}
+[21.213686] (adc_missions) JobEnded: {'identifier': 'adc_missions', 'rc': 0}
+[21.213953] (-) EventReactorShutdown: {}

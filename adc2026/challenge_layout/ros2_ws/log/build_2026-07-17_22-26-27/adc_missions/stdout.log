@@ -1,0 +1,34 @@
+running develop
+running egg_info
+creating adc_missions.egg-info
+writing adc_missions.egg-info/PKG-INFO
+writing dependency_links to adc_missions.egg-info/dependency_links.txt
+writing entry points to adc_missions.egg-info/entry_points.txt
+writing requirements to adc_missions.egg-info/requires.txt
+writing top-level names to adc_missions.egg-info/top_level.txt
+writing manifest file 'adc_missions.egg-info/SOURCES.txt'
+reading manifest file 'adc_missions.egg-info/SOURCES.txt'
+writing manifest file 'adc_missions.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/python3.10/site-packages/adc-missions.egg-link (link to .)
+Installing lane_detector script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions
+Installing obstacle_avoidance script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions
+Installing parking script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions
+Installing parking_line script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions
+Installing pure_pursuit script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions
+Installing serial_bridge script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions
+Installing traffic_stop_go script to /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/lib/adc_missions
+
+Installed /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions
+running symlink_data
+creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/ament_index
+creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/ament_index/resource_index
+creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/ament_index/resource_index/packages
+symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/resource/adc_missions -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/ament_index/resource_index/packages
+symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/package.xml -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions
+creating /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/launch
+symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/launch/mission4_parking.launch.py -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/launch
+symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/launch/mission2_obstacle.launch.py -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/launch
+symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/launch/common.launch.py -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/launch
+symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/launch/mission3_traffic.launch.py -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/launch
+symbolically linking /home/chyun/adc2026/challenge_layout/ros2_ws/build/adc_missions/launch/mission1_timetrial.launch.py -> /home/chyun/adc2026/challenge_layout/ros2_ws/install/adc_missions/share/adc_missions/launch

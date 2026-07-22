@@ -1,0 +1,14 @@
+{
+  "t_start": 1784365541.756282,
+  "t_end": 1784365623.028936,
+  "start_iso": "2026-07-18T18:05:41.756282",
+  "counts": {
+    "front": 1836,
+    "debug": 1827,
+    "lane": 1827,
+    "control": 1826,
+    "override": 0,
+    "ultrasonic": 419
+  },
+  "nominal_fps": 30.0
+}

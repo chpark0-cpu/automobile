@@ -1,0 +1,9 @@
+[console_scripts]
+lane_detector = adc_missions.lane_detector_node:ros_main
+obstacle_avoidance = adc_missions.obstacle_avoidance_node:ros_main
+parking = adc_missions.parking_node:ros_main
+parking_line = adc_missions.parking_line_node:ros_main
+pure_pursuit = adc_missions.lane_pure_pursuit_node:main
+serial_bridge = adc_missions.serial_bridge_node:ros_main
+traffic_stop_go = adc_missions.traffic_stop_go_node:ros_main
+
